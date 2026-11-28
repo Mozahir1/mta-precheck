@@ -267,9 +267,9 @@ CREATE TABLE alerts (
     first_seen TEXT NOT NULL,                -- when the checker first saw it in the feed
     cleared_at TEXT                          -- when it left the feed (NULL while still posted)
 );
-INSERT INTO "alerts" VALUES('lmm:alert:278312:26','Delays','Uptown [A][D] trains are running with delays after we requested NYPD for someone being disruptive at 125 St.','2026-11-27 21:53:51','2026-11-27 21:58:29','2026-11-27 22:23:52',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:278313:26','Delays','Uptown [6] trains are running with delays after we requested NYPD for people being disruptive on a train at 51 St.','2026-11-27 22:01:21','2026-11-27 22:01:21','2026-11-27 22:23:52',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:278314:26','Delays','8 Av-bound [L] trains are delayed while we investigate why a train’s brakes activated near Bedford Av.','2026-11-27 22:07:37','2026-11-27 22:07:37','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278312:26','Delays','Uptown [A][D] trains are running with delays after we requested NYPD for someone being disruptive at 125 St.','2026-11-27 21:53:51','2026-11-27 21:58:29','2026-11-27 22:23:52','2026-11-27 22:31:59');
+INSERT INTO "alerts" VALUES('lmm:alert:278313:26','Delays','Uptown [6] trains are running with delays after we requested NYPD for people being disruptive on a train at 51 St.','2026-11-27 22:01:21','2026-11-27 22:01:21','2026-11-27 22:23:52','2026-11-27 22:31:59');
+INSERT INTO "alerts" VALUES('lmm:alert:278314:26','Delays','[L] trains are running with delays in both directions after we removed debris from the tracks that activated a train''s brakes near Bedford Av.','2026-11-27 22:07:37','2026-11-27 22:45:53','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36834','Planned - Stops Skipped','In Manhattan, [A] local skips 81 St-Museum of Natural History in both directions due to the rescheduled Thanksgiving Day Parade','2026-11-27 11:54:23','2026-11-27 13:02:57','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36833','Planned - Stops Skipped','In Manhattan, [C] skips 81 St-Museum of Natural History in both directions due to the rescheduled Thanksgiving Day Parade','2026-11-27 11:48:53','2026-11-27 22:10:40','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36807','Expect Delays','[A][D] trains will run at slower speeds and you may experience longer wait times','2026-11-25 14:43:11','2026-11-25 14:49:09','2026-11-27 22:23:52',NULL);
