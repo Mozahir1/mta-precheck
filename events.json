@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Sunday shift",
+    "days": "Sun",
+    "time": "11:30",
+    "lines": "E"
+  },
+  {
+    "name": "school",
+    "days": "Mon,Tue,Wed,Thu",
+    "time": "15:00",
+    "lines": "6"
+  },
+  {
+    "name": "gym",
+    "days": "Thu,Sat,Sun",
+    "time": "13:00",
+    "lines": "R"
+  },
+  {
+    "name": "testalpha",
+    "days": "",
+    "time": "08:00",
+    "lines": "A B C D E F G J L M N Q R W Z"
+  },
+  {
+    "name": "testnum",
+    "days": "",
+    "time": "08:00",
+    "lines": "1 2 3 4 5 6 7"
+  },
+  {
+    "name": "testalpha",
+    "days": "",
+    "time": "13:00",
+    "lines": "A B C D E F G J L M N Q R W Z"
+  },
+  {
+    "name": "testnum",
+    "days": "",
+    "time": "13:00",
+    "lines": "1 2 3 4 5 6 7"
+  },
+  {
+    "name": "testalpha",
+    "days": "",
+    "time": "18:00",
+    "lines": "A B C D E F G J L M N Q R W Z"
+  },
+  {
+    "name": "testnum",
+    "days": "",
+    "time": "18:00",
+    "lines": "1 2 3 4 5 6 7"
+  },
+  {
+    "name": "testalpha",
+    "days": "",
+    "time": "20:50",
+    "lines": "A B C D E F G J L M N Q R W Z"
+  },
+  {
+    "name": "testnum",
+    "days": "",
+    "time": "20:50",
+    "lines": "1 2 3 4 5 6 7"
+  }
+]
