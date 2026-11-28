@@ -148,8 +148,7 @@ def save(db):  # writes history.sql; on GitHub Actions also commits and pushes i
 def main():
     minutes = float(sys.argv[sys.argv.index("--minutes") + 1]) if "--minutes" in sys.argv else 0
     stop, db = time.time() + minutes * 60, open_db()
-    fetched = saved = time.time()
-    fetched -= 120  # record the feed on the first look
+    fetched = saved = 0  # record the feed and save on the first look
     print(f"Phone notifications: {'on' if TOPIC else 'off (NTFY_TOPIC is not set)'}", flush=True)
     while True:
         git("pull", "-q", "--rebase", "--autostash")  # picks up events saved from the page
