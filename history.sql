@@ -258,6 +258,9 @@ INSERT INTO "alert_lines" VALUES('lmm:planned_work:29166','7',10);
 INSERT INTO "alert_lines" VALUES('lmm:planned_work:29084','7',10);
 INSERT INTO "alert_lines" VALUES('lmm:planned_work:29082','L',10);
 INSERT INTO "alert_lines" VALUES('lmm:planned_work:29070','L',10);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278317:26','R',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278318:26','F',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278319:29','A',29);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -269,9 +272,9 @@ CREATE TABLE alerts (
 );
 INSERT INTO "alerts" VALUES('lmm:alert:278312:26','Delays','Uptown [A][D] trains are running with delays after we requested NYPD for someone being disruptive at 125 St.','2026-11-27 21:53:51','2026-11-27 21:58:29','2026-11-27 22:23:52','2026-11-27 22:31:59');
 INSERT INTO "alerts" VALUES('lmm:alert:278313:26','Delays','Uptown [6] trains are running with delays after we requested NYPD for people being disruptive on a train at 51 St.','2026-11-27 22:01:21','2026-11-27 22:01:21','2026-11-27 22:23:52','2026-11-27 22:31:59');
-INSERT INTO "alerts" VALUES('lmm:alert:278314:26','Delays','[L] trains are running with delays in both directions after we removed debris from the tracks that activated a train''s brakes near Bedford Av.','2026-11-27 22:07:37','2026-11-27 22:45:53','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278314:26','Delays','[L] trains are running with delays in both directions after we removed debris from the tracks that activated a train''s brakes near Bedford Av.','2026-11-27 22:07:37','2026-11-27 22:45:53','2026-11-27 22:23:52','2026-11-27 23:32:46');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36834','Planned - Stops Skipped','In Manhattan, [A] local skips 81 St-Museum of Natural History in both directions due to the rescheduled Thanksgiving Day Parade','2026-11-27 11:54:23','2026-11-27 13:02:57','2026-11-27 22:23:52',NULL);
-INSERT INTO "alerts" VALUES('lmm:planned_work:36833','Planned - Stops Skipped','In Manhattan, [C] skips 81 St-Museum of Natural History in both directions due to the rescheduled Thanksgiving Day Parade','2026-11-27 11:48:53','2026-11-27 22:10:40','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:36833','Planned - Stops Skipped','In Manhattan, [C] skips 81 St-Museum of Natural History in both directions due to the rescheduled Thanksgiving Day Parade','2026-11-27 11:48:53','2026-11-27 22:10:40','2026-11-27 22:23:52','2026-11-27 23:32:46');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36807','Expect Delays','[A][D] trains will run at slower speeds and you may experience longer wait times','2026-11-25 14:43:11','2026-11-25 14:49:09','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36803','Boarding Change','All [SIR] trains from Jefferson Av to Old Town board from the Tottenville-bound platform','2026-11-25 14:25:45','2026-11-25 14:25:45','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36802','Boarding Change','All [SIR] trains from Huguenot to Eltingville board from the Tottenville-bound platform','2026-11-25 14:24:05','2026-11-25 14:24:38','2026-11-27 22:23:52',NULL);
@@ -480,6 +483,9 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:29166','Boarding Change','In Queen
 INSERT INTO "alerts" VALUES('lmm:planned_work:29084','Boarding Change','In Queens, all [7] trains at Hunters Point Av and Vernon Blvd-Jackson Av board from the Flushing-bound platform','2025-12-01 09:21:08','2026-11-27 03:45:47','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:29082','Boarding Change','In Manhattan, all [L] trains at 1 Av and 3 Av board from the Brooklyn-bound platform','2025-12-01 08:46:25','2026-11-20 04:24:12','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:29070','Boarding Change','In Manhattan, all [L] trains at 3 Av and 1 Av board from the 8 Av-bound platform','2025-11-26 15:03:39','2026-10-27 04:45:23','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278317:26','Delays','Uptown [R] trains are running with delays after we addressed a signal problem at Jay St-MetroTech.','2026-11-27 23:31:49','2026-11-27 23:31:49','2026-11-27 23:32:46','2026-11-27 23:59:06');
+INSERT INTO "alerts" VALUES('lmm:alert:278318:26','Delays','Coney Island-Stillwell Av-bound [F] trains are running with delays after NYPD conducted an investigation on a train at Jay St-MetroTech.','2026-11-27 23:47:19','2026-11-27 23:58:32','2026-11-27 23:48:58',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278319:29','Stops Skipped','[A] trains will not stop at Euclid Av in either direction while NYPD conducts an investigation at that station.','2026-11-27 23:57:49','2026-11-27 23:57:49','2026-11-27 23:59:06',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
