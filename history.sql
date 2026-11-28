@@ -272,6 +272,7 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:278324:29','4',29);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278325:32','D',32);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278325:26','N',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278326:26','FS',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278329:26','D',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -505,7 +506,8 @@ INSERT INTO "alerts" VALUES('lmm:alert:278323:26','Delays','Coney Island-Stillwe
 INSERT INTO "alerts" VALUES('lmm:alert:278324:29','Stops Skipped','Uptown [2] [4] trains are running with delays after we performed track maintenance near Eastern Pkwy-Brooklyn Museum.','2026-11-28 02:31:44','2026-11-28 02:40:51','2026-11-28 02:33:04','2026-11-28 03:09:31');
 INSERT INTO "alerts" VALUES('lmm:alert:278325:32','Reroute','Coney Island-Stillwell Av-bound [D] trains are running on the [N] line from 36 St to Coney Island-Stillwell Av.','2026-11-28 02:57:29','2026-11-28 03:09:30','2026-11-28 02:59:24',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:278325:26','Delays','Coney Island-Stillwell Av-bound [D] trains are running on the [N] line from 36 St to Coney Island-Stillwell Av.','2026-11-28 02:57:29','2026-11-28 03:09:30','2026-11-28 02:59:24',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:278326:26','Delays','[FS] trains are running with delays in both directions after NYPD/EMS responded to a person in need at Prospect Park.','2026-11-28 03:37:18','2026-11-28 03:52:37','2026-11-28 03:37:54',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278326:26','Delays','[FS] trains are running with delays in both directions after NYPD/EMS responded to a person in need at Prospect Park.','2026-11-28 03:37:18','2026-11-28 03:52:37','2026-11-28 03:37:54','2026-11-28 04:38:55');
+INSERT INTO "alerts" VALUES('lmm:alert:278329:26','Delays','Uptown [D] trains are running with delays after we removed a train car in need of cleaning from service at 59 St-Columbus Circle.','2026-11-28 04:37:03','2026-11-28 04:37:03','2026-11-28 04:38:55',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
