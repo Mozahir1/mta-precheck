@@ -366,6 +366,8 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:278411:26','4',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278411:26','6',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278412:26','4',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278412:26','6',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278413:26','D',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278414:26','A',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -657,6 +659,8 @@ INSERT INTO "alerts" VALUES('lmm:alert:278409:26','Delays','8 Av-bound [L] train
 INSERT INTO "alerts" VALUES('lmm:alert:278410:26','Delays','Downtown [1] trains are running with delays after we addressed a switch problem near 103 St.','2026-11-29 02:44:47','2026-11-29 02:58:00','2026-11-29 02:46:46','2026-11-29 03:27:27');
 INSERT INTO "alerts" VALUES('lmm:alert:278411:26','Delays','Woodlawn-bound [4] and Pelham Bay Park-bound [6] trains are running with delays after we removed debris from the tracks earlier at 103 St.','2026-11-29 03:26:09','2026-11-29 03:26:09','2026-11-29 03:27:27','2026-11-29 03:47:46');
 INSERT INTO "alerts" VALUES('lmm:alert:278412:26','Delays','Uptown [4][6] trains are running on the express track from 14 St-Union Sq to Grand Central-42 St while we perform track maintenance near Grand Central-42 St.','2026-11-29 03:47:37','2026-11-29 03:47:37','2026-11-29 03:47:46',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278413:26','Delays','Uptown [D] trains are running with delays after the NYPD conducted an investigation on a train at 62 St.','2026-11-29 04:10:14','2026-11-29 04:21:19','2026-11-29 04:12:10',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278414:26','Delays','Downtown [A] trains are running with delays after we moved a train that had its brakes activated near 145 St.','2026-11-29 04:11:09','2026-11-29 04:22:22','2026-11-29 04:12:10',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
