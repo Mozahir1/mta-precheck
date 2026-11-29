@@ -402,6 +402,13 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:278435:32','E',32);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278437:26','D',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278438:26','J',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278439:26','1',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278440:26','6',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278440:29','6',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278442:26','A',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278443:29','2',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278443:26','2',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278445:26','J',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278445:34','J',34);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -714,9 +721,16 @@ INSERT INTO "alerts" VALUES('lmm:alert:278434:26','Delays','[A] trains are delay
 INSERT INTO "alerts" VALUES('lmm:alert:278432:29','Stops Skipped','Euclid Av-bound [C] trains are running express from Broadway Junction to Euclid Av.','2026-11-29 10:49:20','2026-11-29 10:52:54','2026-11-29 10:54:17','2026-11-29 10:56:18');
 INSERT INTO "alerts" VALUES('lmm:alert:278435:26','Delays','Downtown [E] trains are running with delays after EMS responded to someone in need of medical assistance on a train at 7 Av.','2026-11-29 11:09:24','2026-11-29 11:25:49','2026-11-29 11:10:26','2026-11-29 11:56:21');
 INSERT INTO "alerts" VALUES('lmm:alert:278435:32','Reroute','Downtown [E] trains are running via the [F] line from 5 Av/53 St to W 4 St-Wash Sq.','2026-11-29 11:09:24','2026-11-29 11:13:20','2026-11-29 11:14:28','2026-11-29 11:26:04');
-INSERT INTO "alerts" VALUES('lmm:alert:278437:26','Delays','Downtown [D] trains are running with delays while we address a signal problem near 34 St-Herald Sq.','2026-11-29 11:54:30','2026-11-29 12:10:22','2026-11-29 11:56:21',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278437:26','Delays','Downtown [D] trains are running with delays after we addressed a signal problem near 34 St-Herald Sq.','2026-11-29 11:54:30','2026-11-29 13:20:54','2026-11-29 11:56:21','2026-11-29 13:37:05');
 INSERT INTO "alerts" VALUES('lmm:alert:278438:26','Delays','[J] trains are running with delays in both directions after we moved a train that had its brakes activated at 75 St-Elderts Ln.','2026-11-29 11:55:48','2026-11-29 12:16:04','2026-11-29 11:56:21','2026-11-29 12:50:21');
-INSERT INTO "alerts" VALUES('lmm:alert:278439:26','Delays','Downtown [1] trains are running with delays after we removed a train with a door problem from service at 191 St.','2026-11-29 12:53:57','2026-11-29 12:54:05','2026-11-29 12:54:23',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278439:26','Delays','Downtown [1] trains are running with delays after we removed a train with a door problem from service at 191 St.','2026-11-29 12:53:57','2026-11-29 12:54:05','2026-11-29 12:54:23','2026-11-29 13:16:49');
+INSERT INTO "alerts" VALUES('lmm:alert:278440:26','Delays','Downtown [6] trains are running with delays after we removed a train with a door problem from service at Zerega Av.','2026-11-29 13:02:00','2026-11-29 13:15:31','2026-11-29 13:02:38','2026-11-29 13:37:05');
+INSERT INTO "alerts" VALUES('lmm:alert:278440:29','Stops Skipped','Downtown [6] trains are running express from Pelham Bay Park to Parkchester.','2026-11-29 13:02:00','2026-11-29 13:04:16','2026-11-29 13:04:40','2026-11-29 13:10:44');
+INSERT INTO "alerts" VALUES('lmm:alert:278442:26','Delays','Uptown [A] trains are running with delays after the South Channel Bridge was opened for marine traffic to pass.','2026-11-29 13:21:15','2026-11-29 13:36:36','2026-11-29 13:22:53',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278443:29','Stops Skipped','Wakefield-241 St-bound [2] trains are running express from E 180 St to 219 St.','2026-11-29 13:22:43','2026-11-29 13:22:43','2026-11-29 13:22:53','2026-11-29 13:39:06');
+INSERT INTO "alerts" VALUES('lmm:alert:278443:26','Delays','Wakefield-241 St-bound [2] trains are running with delays after EMS responded to someone in need of medical assistance on a train at Allerton Av.','2026-11-29 13:22:43','2026-11-29 13:38:22','2026-11-29 13:39:06',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278445:26','Delays','Broad St-bound [J] trains are delayed while we investigate what caused a train''s brakes to activate at Chambers St.','2026-11-29 13:40:37','2026-11-29 13:40:37','2026-11-29 13:41:08','2026-11-29 13:45:11');
+INSERT INTO "alerts" VALUES('lmm:alert:278445:34','Part Suspended','There is no [J] service between Broad St and Chambers St.','2026-11-29 13:40:37','2026-11-29 13:44:14','2026-11-29 13:45:11',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
