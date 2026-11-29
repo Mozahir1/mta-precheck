@@ -339,6 +339,15 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:278394:26','L',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278395:29','1',29);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278395:26','1',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278397:26','6',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278399:26','2',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278399:26','3',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278400:26','2',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278400:26','3',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278401:26','N',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278401:26','R',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278401:29','N',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278401:29','R',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278401:29','Q',29);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -599,7 +608,7 @@ INSERT INTO "alerts" VALUES('lmm:alert:278370:34','Part Suspended','No [3] betwe
 INSERT INTO "alerts" VALUES('lmm:alert:278375:26','Delays','Downtown [E][F] trains are running with delays after we conducted an investigation at Forest Hills-71 Av.','2026-11-28 16:50:15','2026-11-28 16:53:19','2026-11-28 16:50:39','2026-11-28 17:12:26');
 INSERT INTO "alerts" VALUES('lmm:alert:278377:26','Delays','Uptown [1] trains are running with delays after we moved a train that had its brakes activated near Cathedral Pkwy-110 St.','2026-11-28 17:10:39','2026-11-28 17:29:00','2026-11-28 17:12:26','2026-11-28 17:42:16');
 INSERT INTO "alerts" VALUES('lmm:alert:278380:26','Delays','Broad St-bound [J] trains are running with delays after we addressed a door problem on a train at Marcy Av.','2026-11-28 17:41:39','2026-11-28 17:41:53','2026-11-28 17:42:16','2026-11-28 18:10:38');
-INSERT INTO "alerts" VALUES('lmm:alert:278381:26','Delays','[A] trains are running with delays in both directions after we addressed a mechanical problem with the South Channel Bridge.','2026-11-28 18:12:27','2026-11-28 21:53:24','2026-11-28 18:12:39',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278381:26','Delays','Uptown [A] trains are running with delays after we addressed a mechanical problem with the South Channel Bridge.','2026-11-28 18:12:27','2026-11-28 23:00:17','2026-11-28 18:12:39',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:278385:26','Delays','Queens-bound [A] and Euclid Av-bound [C] trains are running with delays after we requested EMS for a person in need on a train at Jay St-MetroTech.','2026-11-28 18:40:19','2026-11-28 18:50:28','2026-11-28 18:40:59','2026-11-28 19:07:20');
 INSERT INTO "alerts" VALUES('lmm:alert:278381:34','Part Suspended','No [A] between Broad Channel and Far Rockaway-Mott Av. Take Q22 and Q52-SBS buses or LIRR. [A] trains are running with delays in both directions.','2026-11-28 18:12:27','2026-11-28 20:37:59','2026-11-28 18:51:06','2026-11-28 21:54:35');
 INSERT INTO "alerts" VALUES('lmm:alert:278388:26','Delays','Downtown [4][5] trains are running with delays after we addressed a mechanical problem on a train at Grand Central-42 St.','2026-11-28 19:46:22','2026-11-28 19:47:03','2026-11-28 19:47:49','2026-11-28 20:02:31');
@@ -612,7 +621,11 @@ INSERT INTO "alerts" VALUES('lmm:alert:278393:26','Delays','Flushing-Main St-bou
 INSERT INTO "alerts" VALUES('lmm:alert:278394:26','Delays','[L] trains are running with delays in both directions after EMS responded to a person in need on a train at 8 Av.','2026-11-28 21:24:07','2026-11-28 21:41:45','2026-11-28 21:24:20','2026-11-28 22:10:41');
 INSERT INTO "alerts" VALUES('lmm:alert:278395:29','Stops Skipped','Uptown [1] trains are running express from Chambers St to 14 St while we investigate a door problem on a train at Franklin St.','2026-11-28 21:31:57','2026-11-28 21:31:57','2026-11-28 21:32:25','2026-11-28 21:40:29');
 INSERT INTO "alerts" VALUES('lmm:alert:278395:26','Delays','Uptown [1] trains are running with delays after we addressed a door problem on a train at Franklin St.','2026-11-28 21:31:57','2026-11-28 21:40:17','2026-11-28 21:40:29','2026-11-28 22:10:41');
-INSERT INTO "alerts" VALUES('lmm:alert:278397:26','Delays','Brooklyn Bridge-City Hall-bound [6] trains are running with delays after we got medical help for someone on a train at Brooklyn Bridge-City Hall.','2026-11-28 22:09:35','2026-11-28 22:09:35','2026-11-28 22:10:41',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278397:26','Delays','Brooklyn Bridge-City Hall-bound [6] trains are running with delays after we got medical help for someone on a train at Brooklyn Bridge-City Hall.','2026-11-28 22:09:35','2026-11-28 22:09:35','2026-11-28 22:10:41','2026-11-28 22:30:51');
+INSERT INTO "alerts" VALUES('lmm:alert:278399:26','Delays','Flatbush Av-Brooklyn College-bound [2] and New Lots Av-bound [3] trains are running with delays after we addressed a door problem on a train at Clark St.','2026-11-28 22:32:23','2026-11-28 22:32:23','2026-11-28 22:32:52','2026-11-28 22:34:53');
+INSERT INTO "alerts" VALUES('lmm:alert:278400:26','Delays','Flatbush Av-Brooklyn College-bound [2] and New Lots Av-bound [3] are running with delays after we removed a train with a door problem from service at Borough Hall.','2026-11-28 22:33:28','2026-11-28 22:38:35','2026-11-28 22:34:53','2026-11-28 23:01:03');
+INSERT INTO "alerts" VALUES('lmm:alert:278401:26','Delays','Downtown [N][R] trains are delayed while we get medical help for someone on a train at 49 St.','2026-11-28 23:11:59','2026-11-28 23:11:59','2026-11-28 23:13:08','2026-11-28 23:15:09');
+INSERT INTO "alerts" VALUES('lmm:alert:278401:29','Stops Skipped','Downtown [N][Q][R] trains are running express from 57 St/7 Av to Times Sq-42 St while request EMS assistance for someone on a train at 49 St.','2026-11-28 23:11:59','2026-11-28 23:18:40','2026-11-28 23:15:09',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
