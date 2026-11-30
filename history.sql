@@ -447,6 +447,9 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:278501:26','A',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278501:26','H',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278502:32','D',32);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278504:26','F',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278505:26','F',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278508:32','F',32);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278502:26','D',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -799,8 +802,11 @@ INSERT INTO "alerts" VALUES('lmm:alert:278496:26','Delays','Pelham Bay Park-boun
 INSERT INTO "alerts" VALUES('lmm:alert:278499:26','Delays','Queens-bound [A] trains are running with delays after we moved a train that had its brakes activated at Aqueduct-N Conduit Av.','2026-11-30 00:03:15','2026-11-30 00:22:44','2026-11-30 00:05:17','2026-11-30 00:47:56');
 INSERT INTO "alerts" VALUES('lmm:alert:278500:26','Delays','You may wait longer for St. George-bound [SIR] trains.','2026-11-30 00:45:59','2026-11-30 00:52:52','2026-11-30 00:47:56','2026-11-30 01:18:26');
 INSERT INTO "alerts" VALUES('lmm:alert:278501:26','Delays','[A] trains are running with delays in both directions after the South Channel Bridge opened for marine traffic to pass.','2026-11-30 01:17:50','2026-11-30 01:25:53','2026-11-30 01:18:26','2026-11-30 01:42:51');
-INSERT INTO "alerts" VALUES('lmm:alert:278502:32','Reroute','Coney Island-Stillwell Av-bound [D] trains are running via the [N] line from 36 St to Coney Island-Stillwell Av.','2026-11-30 01:41:57','2026-11-30 01:41:57','2026-11-30 01:42:51',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:278504:26','Delays','Coney Island-Stillwell Av-bound [F] trains are delayed while we address a door problem on a train at Bay Pkwy.','2026-11-30 01:55:37','2026-11-30 01:55:37','2026-11-30 01:57:04',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278502:32','Reroute','Coney Island-Stillwell Av-bound [D] trains are running via the [N] line from 36 St to Coney Island-Stillwell Av.','2026-11-30 01:41:57','2026-11-30 01:41:57','2026-11-30 01:42:51','2026-11-30 02:41:47');
+INSERT INTO "alerts" VALUES('lmm:alert:278504:26','Delays','Coney Island-Stillwell Av-bound [F] trains are running with delays after we addressed a door problem on a train at Bay Pkwy.','2026-11-30 01:55:37','2026-11-30 02:01:37','2026-11-30 01:57:04','2026-11-30 02:17:24');
+INSERT INTO "alerts" VALUES('lmm:alert:278505:26','Delays','Coney Island-Stillwell Av-bound [F] trains are running with delays after we addressed a door problem on a train at Avenue I.','2026-11-30 02:12:31','2026-11-30 02:16:11','2026-11-30 02:13:21','2026-11-30 02:41:47');
+INSERT INTO "alerts" VALUES('lmm:alert:278508:32','Reroute','Downtown [F] trains are running on the [A] line from W 4 St-Wash Sq to Jay St-MetroTech.','2026-11-30 02:29:26','2026-11-30 02:29:26','2026-11-30 02:29:35',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278502:26','Delays','Coney Island-Stillwell Av-bound [D] trains are running with delays after we conducted track maintenance near 9 Av.','2026-11-30 01:41:57','2026-11-30 02:40:47','2026-11-30 02:41:47',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
