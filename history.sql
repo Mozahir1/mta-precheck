@@ -1422,6 +1422,7 @@ INSERT INTO "checks" VALUES(94,'testnum','2026-12-01 13:00:00',30,'1 2 3 4 5 6 7
 INSERT INTO "checks" VALUES(95,'testalpha','2026-12-01 13:00:00',10,'A B C D E F G J L M N Q R W Z','2026-12-01 12:50:12',0);
 INSERT INTO "checks" VALUES(96,'testnum','2026-12-01 13:00:00',10,'1 2 3 4 5 6 7','2026-12-01 12:50:12',0);
 INSERT INTO "checks" VALUES(97,'school','2026-12-01 15:00:00',60,'6','2026-12-01 14:00:10',0);
+INSERT INTO "checks" VALUES(98,'school','2026-12-01 15:00:00',30,'6','2026-12-01 14:30:11',0);
 CREATE INDEX alert_lines_by_line ON alert_lines (line);
 CREATE INDEX alerts_by_first_seen ON alerts (first_seen);
 CREATE VIEW alert_durations AS
