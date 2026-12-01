@@ -558,6 +558,7 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:278664:29','R',29);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278670:26','A',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278670:26','D',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278672:26','7',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278672:34','7',34);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -977,7 +978,8 @@ INSERT INTO "alerts" VALUES('lmm:alert:278662:26','Delays','Downtown [E][F] trai
 INSERT INTO "alerts" VALUES('lmm:alert:278664:26','Delays','Coney Island-Stillwell Av-bound [D]/Bay Ridge-95 St-bound [R] trains are delayed due to an NYPD investigation at Union St.','2026-11-30 23:11:29','2026-11-30 23:11:29','2026-11-30 23:11:31','2026-11-30 23:17:34');
 INSERT INTO "alerts" VALUES('lmm:alert:278664:29','Stops Skipped','Coney Island-Stillwell Av-bound [D][N]/Bay Ridge-95 St-bound [R] trains are running on the express track from Atlantic Av-Barclays Ctr to 36 St while we conduct an investigation at Union St.','2026-11-30 23:11:29','2026-12-01 00:28:07','2026-11-30 23:17:34',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:278670:26','Delays','[A][D] trains are delayed in both directions due to track maintenance in Manhattan.','2026-11-30 23:59:52','2026-11-30 23:59:52','2026-12-01 00:01:54',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:278672:26','Delays','[7] trains are delayed in both directions while emergency teams respond to a person who was struck by a train at 46 St-Bliss St.','2026-12-01 00:47:34','2026-12-01 00:48:17','2026-12-01 00:48:16',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278672:26','Delays','[7] trains are delayed in both directions while emergency teams respond to a person who was struck by a train at 46 St-Bliss St.','2026-12-01 00:47:34','2026-12-01 00:48:17','2026-12-01 00:48:16','2026-12-01 01:16:29');
+INSERT INTO "alerts" VALUES('lmm:alert:278672:34','Part Suspended','There is no [7] service between 74 St-Broadway and Queensboro Plaza in both directions.','2026-12-01 00:47:34','2026-12-01 01:22:19','2026-12-01 01:16:29',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
