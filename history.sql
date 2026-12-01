@@ -595,6 +595,14 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:278713:26','E',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278713:26','F',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278711:26','B',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:278711:26','C',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278721:26','4',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278721:26','5',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278722:26','M',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278722:26','R',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278723:26','B',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278723:26','D',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278723:32','B',32);
+INSERT INTO "alert_lines" VALUES('lmm:alert:278723:32','D',32);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -1035,8 +1043,12 @@ INSERT INTO "alerts" VALUES('lmm:alert:278705:26','Delays','Forest Hills-71 Av-b
 INSERT INTO "alerts" VALUES('lmm:alert:278708:26','Delays','Uptown [4][5] trains are running with delays after we addressed a signal malfunction near 14 St-Union Sq.','2026-12-01 07:45:42','2026-12-01 08:02:17','2026-12-01 07:46:34','2026-12-01 08:20:25');
 INSERT INTO "alerts" VALUES('lmm:alert:278709:26','Delays','Uptown [2][3] trains are running with delays after we requested NYPD assistance with someone being disruptive on a train at Borough Hall.','2026-12-01 07:49:11','2026-12-01 08:08:26','2026-12-01 07:50:06','2026-12-01 08:20:25');
 INSERT INTO "alerts" VALUES('lmm:alert:278711:29','Stops Skipped','Uptown [B][C] trains are bypassing 72 St while we request medical help for someone at that station. For service to/from this station, take a downtown [B][C] train.','2026-12-01 07:53:38','2026-12-01 07:53:38','2026-12-01 07:54:09','2026-12-01 08:02:14');
-INSERT INTO "alerts" VALUES('lmm:alert:278713:26','Delays','[E][F] trains are running with delays in both directions after we moved a train that had its brakes activated near Sutphin Blvd-Archer Ave.','2026-12-01 08:00:09','2026-12-01 08:11:50','2026-12-01 08:00:13',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:278711:26','Delays','Uptown [B][C] trains have resumed stopping at 72 St after we requested medical help for someone at that station. Expect delays.','2026-12-01 07:53:38','2026-12-01 08:01:53','2026-12-01 08:02:14',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278713:26','Delays','[E][F] trains are running with delays in both directions after we moved a train that had its brakes activated near Sutphin Blvd-Archer Ave.','2026-12-01 08:00:09','2026-12-01 08:11:50','2026-12-01 08:00:13','2026-12-01 08:40:40');
+INSERT INTO "alerts" VALUES('lmm:alert:278711:26','Delays','Uptown [B][C] trains have resumed stopping at 72 St after we requested medical help for someone at that station. Expect delays.','2026-12-01 07:53:38','2026-12-01 08:01:53','2026-12-01 08:02:14','2026-12-01 08:32:34');
+INSERT INTO "alerts" VALUES('lmm:alert:278721:26','Delays','Downtown [4][5] trains are running with delays after we remmoved a train with a mechanical problem from service at Bowling Green.','2026-12-01 08:39:06','2026-12-01 08:42:38','2026-12-01 08:40:40',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278722:26','Delays','Downtown [M][R] trains are running with delays after we removed a train car in need of cleaning from service at Northern Blvd.','2026-12-01 08:41:58','2026-12-01 08:41:58','2026-12-01 08:42:41',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:278723:26','Delays','Uptown [B][D] trains are delayed while we investigate why a train’s brakes were activated at 145 St.','2026-12-01 08:49:04','2026-12-01 08:49:05','2026-12-01 08:50:47','2026-12-01 08:54:50');
+INSERT INTO "alerts" VALUES('lmm:alert:278723:32','Reroute','Uptown [B][D] trains will run express from 145 St to 161 St-Yankee Stadium. Downtown [D] trains will run local from Bedford Park Blvd to 161 St-Yankee Stadium.','2026-12-01 08:49:04','2026-12-01 08:53:54','2026-12-01 08:54:50',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
