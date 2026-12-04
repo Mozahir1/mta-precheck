@@ -1090,6 +1090,13 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:279113:30','W',30);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279138:26','A',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279138:26','H',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279140:29','E',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279141:26','E',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279141:26','F',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279142:26','Q',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279147:29','4',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279147:29','6',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279148:26','E',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279148:26','F',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -1246,8 +1253,8 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:36267','Planned - Stops Skipped','
 INSERT INTO "alerts" VALUES('lmm:planned_work:36266','Planned - Part Suspended','[5] service ends early between Bowling Green, Manhattan and E 180 St, Bronx','2026-10-30 11:12:32','2026-12-01 12:09:47','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36261','Planned - Stops Skipped','In the Bronx, Pelham Bay Park-bound [6] runs express from Hunts Point Av to Pelham Bay Park','2026-10-30 10:49:25','2026-11-30 12:15:02','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36257','Planned - Part Suspended','In Manhattan, no [A] between Inwood-207 St and 59 St-Columbus Circle','2026-10-30 10:22:33','2026-11-30 16:35:33','2026-11-27 22:23:52',NULL);
-INSERT INTO "alerts" VALUES('lmm:planned_work:36256','Planned - Part Suspended','[C] service ends early','2026-10-30 10:20:38','2026-11-24 14:41:28','2026-11-27 22:23:52',NULL);
-INSERT INTO "alerts" VALUES('lmm:planned_work:36255','Planned - Suspended','[B] service ends early','2026-10-30 10:18:49','2026-11-24 14:43:25','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:36256','Planned - Part Suspended','[C] service ends early','2026-10-30 10:20:38','2026-11-24 14:41:28','2026-11-27 22:23:52','2026-12-03 23:32:27');
+INSERT INTO "alerts" VALUES('lmm:planned_work:36255','Planned - Suspended','[B] service ends early','2026-10-30 10:18:49','2026-11-24 14:43:25','2026-11-27 22:23:52','2026-12-03 22:48:03');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36254','Extra Service','[S] 42 Street Shuttle service runs overnight','2026-10-30 10:14:30','2026-11-05 09:48:36','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36253','Planned - Part Suspended','No [D] between 161 St-Yankee Stadium, Bronx and 59 St-Columbus Circle, Manhattan','2026-10-30 10:12:44','2026-11-30 16:36:39','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36252','Boarding Change','In the Bronx, all [2] trains at 3 Av-149 St board from the Manhattan-bound platform','2026-10-30 08:54:02','2026-11-03 09:41:15','2026-11-27 22:23:52',NULL);
@@ -1820,13 +1827,17 @@ INSERT INTO "alerts" VALUES('lmm:alert:279127:26','Delays','[A][H] trains are ru
 INSERT INTO "alerts" VALUES('lmm:alert:279113:30','Severe Delays','[N][W] trains are running with severe delays in both directions. [Q][R] trains are running with delays in both directions.','2026-12-03 17:07:12','2026-12-03 21:08:12','2026-12-03 19:31:37','2026-12-03 21:47:30');
 INSERT INTO "alerts" VALUES('lmm:alert:279129:26','Delays','Downtown [6] trains are running with delays after we addressed a mechanical problem on a train at 3 Av/138 St.','2026-12-03 19:47:35','2026-12-03 19:47:35','2026-12-03 19:47:48','2026-12-03 20:18:43');
 INSERT INTO "alerts" VALUES('lmm:alert:279113:34','Part Suspended','[N][Q][R] trains are running with severe delays in both directions. Downtown [W] trains are running with severe delays. Uptown [W] service is suspended.','2026-12-03 17:07:12','2026-12-03 19:58:34','2026-12-03 20:00:28','2026-12-03 20:50:07');
-INSERT INTO "alerts" VALUES('lmm:alert:279131:26','Delays','Jamaica-bound [E] [F] running local from Queens Plaza to Jackson Heights-Roosevelt Av. Some Jamaica-bound [F] are rerouted. [E][F][M] delays in both directions.','2026-12-03 20:00:21','2026-12-03 20:28:45','2026-12-03 20:00:28','2026-12-03 22:03:37');
+INSERT INTO "alerts" VALUES('lmm:alert:279131:26','Delays','[E][F] are running with delays in both directions after we addressed a signal problem at Queens Plaza.','2026-12-03 20:00:21','2026-12-03 23:08:43','2026-12-03 20:00:28','2026-12-03 23:30:26');
 INSERT INTO "alerts" VALUES('lmm:alert:279132:26','Delays','Uptown [A] trains are running with delays after we moved a train that had its brakes near Hoyt-Schermerhorn Sts.','2026-12-03 20:01:13','2026-12-03 21:41:41','2026-12-03 20:02:30','2026-12-03 22:03:37');
 INSERT INTO "alerts" VALUES('lmm:alert:279132:25','Express to Local','Uptown [A] trains local from Broadway Junction to Hoyt-Schermerhorn Sts. At Nostrand Av, board uptown [A] on the lower level. Uptown [A][C] running with delays.','2026-12-03 20:01:13','2026-12-03 21:05:25','2026-12-03 20:10:37','2026-12-03 21:37:24');
-INSERT INTO "alerts" VALUES('lmm:alert:279131:25','Express to Local','Jamaica-bound [E] [F] running local from Queens Plaza to Jackson Heights-Roosevelt Av. Some Jamaica-bound [F] are rerouted. [E][F] delays in both directions.','2026-12-03 20:00:21','2026-12-03 22:02:37','2026-12-03 20:12:39',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279131:25','Express to Local','Jamaica-bound [E] [F] running local from Queens Plaza to Jackson Heights-Roosevelt Av. Some Jamaica-bound [F] are rerouted. [E][F] delays in both directions.','2026-12-03 20:00:21','2026-12-03 22:02:37','2026-12-03 20:12:39','2026-12-03 23:10:15');
 INSERT INTO "alerts" VALUES('lmm:alert:279135:26','Delays','Downtown [A][C] trains are running with delays after we conducted an investigation at Canal St.','2026-12-03 20:44:54','2026-12-03 21:20:04','2026-12-03 20:46:04','2026-12-03 21:47:30');
-INSERT INTO "alerts" VALUES('lmm:alert:279138:26','Delays','[A][H] trains are delayed in both directions while the South Channel Bridge opens for marine traffic to pass.','2026-12-03 22:04:17','2026-12-03 22:04:17','2026-12-03 22:05:39',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279138:26','Delays','[A][H] trains are running with delays in both directions after the South Channel Bridge opened for marine traffic to pass.','2026-12-03 22:04:17','2026-12-03 23:00:10','2026-12-03 22:05:39','2026-12-03 23:30:26');
 INSERT INTO "alerts" VALUES('lmm:alert:279140:29','Stops Skipped','Uptown [E] trains are running express from Canal St to 42 St-Port Authority Bus Terminal to avoid congestion. Take [A] local trains.','2026-12-03 22:24:10','2026-12-03 22:24:10','2026-12-03 22:25:50',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279141:26','Delays','[E][F] trains are running with delays in both directions after we restored third-rail power in Queens.','2026-12-03 22:56:50','2026-12-03 22:56:50','2026-12-03 22:58:08','2026-12-03 23:30:26');
+INSERT INTO "alerts" VALUES('lmm:alert:279142:26','Delays','Uptown [Q] trains are running with delays after we requested NYPD assistance for people being disruptive on a train at 57 St/7 Av.','2026-12-03 22:59:58','2026-12-03 22:59:58','2026-12-03 23:00:09','2026-12-03 23:32:27');
+INSERT INTO "alerts" VALUES('lmm:alert:279147:29','Stops Skipped','Downtown [4][6] trains are running on the express track from 14 St-Union Sq to Brooklyn Bridge-City Hall due to an NYPD investigation at 14 St-Union Sq.','2026-12-03 23:29:51','2026-12-03 23:29:51','2026-12-03 23:30:26',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279148:26','Delays','Uptown [E][F] trains are delayed while we request EMS assistance for a person in need on a train at Steinway St.','2026-12-03 23:31:04','2026-12-03 23:31:04','2026-12-03 23:32:27',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
