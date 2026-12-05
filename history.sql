@@ -2087,7 +2087,7 @@ INSERT INTO "alerts" VALUES('lmm:alert:279306:26','Delays','Uptown [D] trains ar
 INSERT INTO "alerts" VALUES('lmm:alert:279306:29','Stops Skipped','Uptown [D] trains are running express from Bay 50 St to 62 St while we investigate why a train''s brakes activated at Bay 50 St.','2026-12-05 00:19:05','2026-12-05 00:26:00','2026-12-05 00:26:26','2026-12-05 00:46:39');
 INSERT INTO "alerts" VALUES('lmm:alert:279307:26','Delays','Uptown [N] trains are delayed while we remove a train car in need of cleaning from service at Times Sq-42 St.','2026-12-05 00:42:31','2026-12-05 00:42:31','2026-12-05 00:42:37','2026-12-05 00:50:41');
 INSERT INTO "alerts" VALUES('lmm:alert:279307:29','Stops Skipped','Uptown [N][Q] trains are running express from Times Sq-42 St to 57 St/7 Av while we remove a train in need of cleaning from service at Times Sq-42 St.','2026-12-05 00:42:31','2026-12-05 00:54:51','2026-12-05 00:50:41',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:279308:26','Delays','[6] trains are delayed in both directions while we investigate why a train''s brakes activated at Bleecker St.','2026-12-05 00:55:50','2026-12-05 00:55:50','2026-12-05 00:56:45',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279308:26','Delays','[6] trains are running with delays in both directions after we moved a train that had its brakes activated at Bleecker St.','2026-12-05 00:55:50','2026-12-05 01:07:16','2026-12-05 00:56:45',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
