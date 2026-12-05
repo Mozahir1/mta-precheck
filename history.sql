@@ -1279,6 +1279,9 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:279337:26','1',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279345:26','2',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279345:26','3',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279347:26','L',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279353:26','7',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279355:26','3',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279355:26','4',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -2135,8 +2138,10 @@ INSERT INTO "alerts" VALUES('lmm:alert:279336:34','Part Suspended','No [A] betwe
 INSERT INTO "alerts" VALUES('lmm:alert:279336:26','Delays','[A] trains are running with delays in both directions after we addressed a switch problem near Rockaway Blvd.','2026-12-05 09:07:45','2026-12-05 09:21:48','2026-12-05 09:17:26','2026-12-05 10:28:32');
 INSERT INTO "alerts" VALUES('lmm:alert:279337:29','Stops Skipped','Downtown [1] trains are running express from Van Cortlandt Park-242 St to 215 St while we investigate why a train''s brakes activated at 231 St.','2026-12-05 10:28:20','2026-12-05 10:28:20','2026-12-05 10:28:32','2026-12-05 10:42:47');
 INSERT INTO "alerts" VALUES('lmm:alert:279337:26','Delays','Downtown [1] trains are running with delays after we moved a train that had its brakes activated at 231 St.','2026-12-05 10:28:20','2026-12-05 11:00:58','2026-12-05 10:42:47','2026-12-05 11:47:49');
-INSERT INTO "alerts" VALUES('lmm:alert:279345:26','Delays','Uptown [2][3] trains are running with delays after we moved a train that had it''s brakes activated at 116 St.','2026-12-05 11:45:51','2026-12-05 12:05:37','2026-12-05 11:47:49',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279345:26','Delays','Uptown [2][3] trains are running with delays after we moved a train that had it''s brakes activated at 116 St.','2026-12-05 11:45:51','2026-12-05 12:05:37','2026-12-05 11:47:49','2026-12-05 13:34:27');
 INSERT INTO "alerts" VALUES('lmm:alert:279347:26','Delays','[L] trains are running with delays in both directions while we perform urgent track maintenance near Livonia Av.','2026-12-05 11:58:27','2026-12-05 12:16:51','2026-12-05 11:59:59',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279353:26','Delays','[7] trains are running with delays in both directions while we conduct track maintenance near Woodside-61 St.','2026-12-05 13:33:15','2026-12-05 13:33:15','2026-12-05 13:34:27',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279355:26','Delays','[3][4] trains are delayed entering/leaving Crown Heights-Utica Av while we request NYPD assistance for people being disruptive at that station.','2026-12-05 13:58:47','2026-12-05 13:58:47','2026-12-05 14:00:38',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
