@@ -1467,6 +1467,16 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:279559:26','5',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279559:29','5',29);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279558:26','1',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279555:29','J',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279563:26','6',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279563:26','6X',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279567:26','N',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279567:34','N',34);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279570:25','N',25);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279570:25','Q',25);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279570:26','R',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279570:26','W',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279570:26','N',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279570:26','Q',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -2458,13 +2468,18 @@ INSERT INTO "alerts" VALUES('lmm:alert:279551:34','Part Suspended','There is no 
 INSERT INTO "alerts" VALUES('lmm:alert:279552:26','Delays','Far Rockaway-Mott Av-bound [A] trains are running with delays after we removed debris from the track near Aqueduct Racetrack.','2026-12-07 10:09:35','2026-12-07 10:13:21','2026-12-07 10:10:23','2026-12-07 10:51:06');
 INSERT INTO "alerts" VALUES('lmm:alert:279554:26','Delays','Some uptown [1] trains are running with delays from 34 St-Penn Station or 72 St to 96 St while our crew conducts track maintenance near 72 St.','2026-12-07 10:25:38','2026-12-07 10:30:06','2026-12-07 10:26:41','2026-12-07 10:36:51');
 INSERT INTO "alerts" VALUES('lmm:alert:279555:26','Delays','Jamaica Center-York College-bound [J] trains are not stopping at Canal St or Bowery. [J] trains are running with delays in both directions.','2026-12-07 10:25:40','2026-12-07 10:46:00','2026-12-07 10:26:41','2026-12-07 11:05:20');
-INSERT INTO "alerts" VALUES('lmm:alert:279554:29','Stops Skipped','Uptown [1] trains are running with delays. Uptown [1] trains are running express from 34 St-Penn Station /72 St to 96 St.','2026-12-07 10:25:38','2026-12-07 10:54:47','2026-12-07 10:36:51',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279554:29','Stops Skipped','Uptown [1] trains are running with delays. Uptown [1] trains are running express from 72 St to 96 St.','2026-12-07 10:25:38','2026-12-07 11:46:38','2026-12-07 10:36:51',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:279558:29','Stops Skipped','Downtown [1] trains are running express from 14 St to Chambers St while we request EMS assistance for someone on a train at Canal St.','2026-12-07 10:44:54','2026-12-07 10:44:54','2026-12-07 10:44:59','2026-12-07 11:05:20');
 INSERT INTO "alerts" VALUES('lmm:alert:279551:26','Delays','[D] trains are running with delays in both directions after EMS responded to someone in need of medical assistance on a train at Norwood-205 St.','2026-12-07 10:09:29','2026-12-07 10:49:36','2026-12-07 10:51:06','2026-12-07 10:57:12');
-INSERT INTO "alerts" VALUES('lmm:alert:279559:26','Delays','Eastchester-Dyre Av-bound [5] trains are delayed while we investigate what caused a train’s brakes to activate near Gun Hill Rd.','2026-12-07 10:56:42','2026-12-07 10:56:42','2026-12-07 10:57:12','2026-12-07 11:03:18');
-INSERT INTO "alerts" VALUES('lmm:alert:279559:29','Stops Skipped','Eastchester-Dyre Av-bound [5] trains will run express from E 180 St to Eastchester-Dyre Av while we remove debris from the tracks near Gun Hill Rd.','2026-12-07 10:56:42','2026-12-07 11:01:26','2026-12-07 11:03:18',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:279558:26','Delays','Downtown [1] trains are running with delays after we requested EMS assistance for someone on a train at Canal St.','2026-12-07 10:44:54','2026-12-07 11:03:34','2026-12-07 11:05:20',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279559:26','Delays','Eastchester-Dyre Av-bound [5] trains are running with delays after we removed debris from the tracks near Gun Hill Rd.','2026-12-07 10:56:42','2026-12-07 11:32:11','2026-12-07 10:57:12','2026-12-07 11:48:07');
+INSERT INTO "alerts" VALUES('lmm:alert:279559:29','Stops Skipped','Eastchester-Dyre Av-bound [5] trains will run express from E 180 St to Eastchester-Dyre Av while we remove debris from the tracks near Gun Hill Rd.','2026-12-07 10:56:42','2026-12-07 11:01:26','2026-12-07 11:03:18','2026-12-07 11:23:42');
+INSERT INTO "alerts" VALUES('lmm:alert:279558:26','Delays','Downtown [1] trains are running with delays after we requested EMS assistance for someone on a train at Canal St.','2026-12-07 10:44:54','2026-12-07 11:03:34','2026-12-07 11:05:20','2026-12-07 11:25:44');
 INSERT INTO "alerts" VALUES('lmm:alert:279555:29','Stops Skipped','Jamaica Center-York College-bound [J] trains are not stopping at Canal St or Bowery. [J] trains are running with delays in both directions.','2026-12-07 10:25:40','2026-12-07 11:05:11','2026-12-07 11:05:20',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279563:26','Delays','Downtown [6][6X] trains are running with delays after we removed a train with a mechanical problem from service at Middletown Rd.','2026-12-07 11:23:32','2026-12-07 11:28:37','2026-12-07 11:23:42',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279567:26','Delays','[N] trains are delayed in both directions while we investigate why a train''s brakes were activated near Coney Island-Stillwell Av.','2026-12-07 11:39:37','2026-12-07 11:39:37','2026-12-07 11:39:58','2026-12-07 11:48:07');
+INSERT INTO "alerts" VALUES('lmm:alert:279567:34','Part Suspended','No [N] at Coney Island-Stillwell Av while we investigate why a train''s brakes activated near that station. Coney Island-Stillwell Av-bound [N] ends at 86 St.','2026-12-07 11:39:37','2026-12-07 11:47:04','2026-12-07 11:48:07',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279570:25','Express to Local','Downtown [N][Q] trains are running local from 34 St-Herald Sq to Canal St while we address a door problem on a train at 34 St-Herald Sq.','2026-12-07 11:53:03','2026-12-07 11:53:03','2026-12-07 11:54:14','2026-12-07 12:04:24');
+INSERT INTO "alerts" VALUES('lmm:alert:279570:26','Delays','Downtown [N][Q][R][W] trains are running with delays after we removed a train with a door problem from service at 34 St-Herald Sq.','2026-12-07 11:53:03','2026-12-07 12:02:49','2026-12-07 11:54:14',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
@@ -3037,6 +3052,15 @@ INSERT INTO "check_alerts" VALUES(251,'lmm:planned_work:31871');
 INSERT INTO "check_alerts" VALUES(252,'lmm:alert:279515:34');
 INSERT INTO "check_alerts" VALUES(252,'lmm:alert:279518:26');
 INSERT INTO "check_alerts" VALUES(255,'lmm:alert:279513:26');
+INSERT INTO "check_alerts" VALUES(256,'lmm:alert:279567:34');
+INSERT INTO "check_alerts" VALUES(256,'lmm:alert:279555:29');
+INSERT INTO "check_alerts" VALUES(256,'lmm:alert:279570:26');
+INSERT INTO "check_alerts" VALUES(256,'lmm:alert:279570:25');
+INSERT INTO "check_alerts" VALUES(257,'lmm:alert:279554:29');
+INSERT INTO "check_alerts" VALUES(257,'lmm:alert:279563:26');
+INSERT INTO "check_alerts" VALUES(257,'lmm:planned_work:35124');
+INSERT INTO "check_alerts" VALUES(257,'lmm:planned_work:31498');
+INSERT INTO "check_alerts" VALUES(257,'lmm:planned_work:29949');
 CREATE TABLE checks (
     check_id       INTEGER PRIMARY KEY,
     event          TEXT NOT NULL,
@@ -3302,6 +3326,8 @@ INSERT INTO "checks" VALUES(252,'testalpha','2026-12-07 08:00:00',30,'A B C D E 
 INSERT INTO "checks" VALUES(253,'testnum','2026-12-07 08:00:00',30,'1 2 3 4 5 6 7','2026-12-07 07:30:10',0);
 INSERT INTO "checks" VALUES(254,'testalpha','2026-12-07 08:00:00',10,'A B C D E F G J L M N Q R W Z','2026-12-07 07:50:24',0);
 INSERT INTO "checks" VALUES(255,'testnum','2026-12-07 08:00:00',10,'1 2 3 4 5 6 7','2026-12-07 07:50:24',0);
+INSERT INTO "checks" VALUES(256,'testalpha','2026-12-07 13:00:00',60,'A B C D E F G J L M N Q R W Z','2026-12-07 12:00:20',0);
+INSERT INTO "checks" VALUES(257,'testnum','2026-12-07 13:00:00',60,'1 2 3 4 5 6 7','2026-12-07 12:00:20',0);
 CREATE INDEX alert_lines_by_line ON alert_lines (line);
 CREATE INDEX alerts_by_first_seen ON alerts (first_seen);
 CREATE VIEW alert_durations AS
