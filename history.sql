@@ -2405,7 +2405,7 @@ INSERT INTO "alerts" VALUES('lmm:alert:279522:26','Delays','Forest Hills-71 Av-b
 INSERT INTO "alerts" VALUES('lmm:alert:279523:26','Delays','Uptown [6] trains are delayed while we investigate why a train''s brakes were activated near 51 St.','2026-12-07 07:58:59','2026-12-07 07:58:59','2026-12-07 08:00:30','2026-12-07 08:02:31');
 INSERT INTO "alerts" VALUES('lmm:alert:279524:25','Express to Local','Uptown [4][5] trains are running local from Franklin Av-Medgar Evers College to Atlantic Av-Barclays Ctr.','2026-12-07 08:00:10','2026-12-07 08:00:10','2026-12-07 08:00:30','2026-12-07 08:04:33');
 INSERT INTO "alerts" VALUES('lmm:alert:279524:26','Delays','Uptown [4][5] trains are running with delays after EMS responded to someone in need on a train at Atlantic Av-Barclays Ctr.','2026-12-07 08:00:10','2026-12-07 08:03:54','2026-12-07 08:00:30',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:279523:29','Stops Skipped','Uptown [6] trains are running express from Grand Central-42 St to 125 St while we investigate why a train''s brakes were activated near 51 St.','2026-12-07 07:58:59','2026-12-07 08:01:39','2026-12-07 08:02:31',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279523:29','Stops Skipped','Uptown [6] trains are running express from Grand Central-42 St to 125 St while we investigate why a train''s brakes were activated near 51 St.','2026-12-07 07:58:59','2026-12-07 08:11:31','2026-12-07 08:02:31',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
