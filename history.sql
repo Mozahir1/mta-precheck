@@ -1610,6 +1610,9 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:279708:26','C',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279709:26','1',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279710:26','N',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279710:26','W',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279712:26','2',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279712:26','5',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279713:26','J',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -2189,8 +2192,8 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:36846','Planned - Stops Skipped','
 INSERT INTO "alerts" VALUES('lmm:alert:278930:34','Part Suspended','No [E][F][M][R] in most of Queens while emergency teams respond to a person who was struck by a train near 65 St.','2026-12-02 14:39:03','2026-12-02 15:37:01','2026-12-02 15:24:45','2026-12-02 15:49:05');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36839','Planned - Stops Skipped','In the Bronx, Manhattan-bound [4] skips 176 St, Mt Eden Av, 170 St, 167 St and 161 St-Yankee Stadium','2026-11-30 09:16:55','2026-12-08 08:59:14','2026-12-02 15:24:45',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:278936:26','Delays','[C] trains are running with delays in both directions after they shared the tracks with rerouted [E] trains.','2026-12-02 15:33:51','2026-12-02 16:58:16','2026-12-02 15:34:54','2026-12-02 17:14:10');
-INSERT INTO "alerts" VALUES('lmm:planned_work:36854','Planned - Stops Skipped','In Queens, Astoria-bound [N] skips 39 Av-Dutch Kills, 36 Av, Broadway and 30 Av','2026-11-30 11:42:31','2026-12-04 15:00:34','2026-12-02 15:36:55',NULL);
-INSERT INTO "alerts" VALUES('lmm:planned_work:36853','Planned - Reroute','No [W] between 57 St-7 Av, Manhattan and Astoria-Ditmars Blvd, Queens - take the [N] instead','2026-11-30 11:36:37','2026-12-04 14:59:34','2026-12-02 15:36:55',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:36854','Planned - Stops Skipped','In Queens, Astoria-bound [N] skips 39 Av-Dutch Kills, 36 Av, Broadway and 30 Av','2026-11-30 11:42:31','2026-12-08 11:27:51','2026-12-02 15:36:55',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:36853','Planned - Reroute','No [W] between 57 St-7 Av, Manhattan and Astoria-Ditmars Blvd, Queens - take the [N] instead','2026-11-30 11:36:37','2026-12-08 11:32:01','2026-12-02 15:36:55',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36840','Planned - Stops Skipped','In Manhattan, downtown [4] local and [6] run express from Grand Central-42 St to Brooklyn Bridge-City Hall','2026-11-30 09:29:51','2026-12-08 08:28:21','2026-12-02 15:36:55',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:278938:29','Stops Skipped','Uptown [F] trains are running express from Kings Hwy to Ditmas Av while we perform urgent track maintenance near Avenue I.','2026-12-02 15:39:33','2026-12-02 15:39:33','2026-12-02 15:40:59','2026-12-02 16:41:46');
 INSERT INTO "alerts" VALUES('lmm:alert:278937:26','Delays','[Q] trains are running with delays in both directions after they shared tracks with rerouted trains in Manhattan.','2026-12-02 15:39:11','2026-12-02 16:33:09','2026-12-02 15:40:59','2026-12-02 17:08:05');
@@ -2701,9 +2704,11 @@ INSERT INTO "alerts" VALUES('lmm:alert:279700:26','Delays','Downtown [6][6X] tra
 INSERT INTO "alerts" VALUES('lmm:alert:279703:26','Delays','Uptown [B][Q] trains are running with delays after we requested EMS help and removed a train from service at DeKalb Av.','2026-12-08 09:12:17','2026-12-08 09:12:17','2026-12-08 09:12:50','2026-12-08 09:33:00');
 INSERT INTO "alerts" VALUES('lmm:alert:279704:26','Delays','Uptown [1] trains are running with delays after we removed a train with a door problem from service at Christopher St-Stonewall.','2026-12-08 09:15:16','2026-12-08 09:23:01','2026-12-08 09:16:53','2026-12-08 09:49:07');
 INSERT INTO "alerts" VALUES('lmm:alert:279708:29','Stops Skipped','Euclid Av-bound [C] trains will run express from Hoyt-Schermerhorn Sts to Broadway Junction while we perform a rail replacement near Hoyt-Schermerhorn Sts.','2026-12-08 10:13:45','2026-12-08 10:13:45','2026-12-08 10:15:20','2026-12-08 10:53:39');
-INSERT INTO "alerts" VALUES('lmm:alert:279708:26','Delays','Euclid Av-bound [C] trains are running with delays after we repaired a rail near Hoyt-Schermerhorn Sts. Euclid Av-bound [C] local service has resumed in Brooklyn.','2026-12-08 10:13:45','2026-12-08 10:53:26','2026-12-08 10:53:39',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279708:26','Delays','Euclid Av-bound [C] trains are running with delays after we repaired a rail near Hoyt-Schermerhorn Sts. Euclid Av-bound [C] local service has resumed in Brooklyn.','2026-12-08 10:13:45','2026-12-08 10:53:26','2026-12-08 10:53:39','2026-12-08 11:17:51');
 INSERT INTO "alerts" VALUES('lmm:alert:279709:26','Delays','Downtown [1] trains are running with delays after we removed a train with a door problem from service at 14 St.','2026-12-08 10:54:40','2026-12-08 10:59:14','2026-12-08 10:55:40','2026-12-08 11:11:47');
 INSERT INTO "alerts" VALUES('lmm:alert:279710:26','Delays','[N][W] trains are running with delays in both directions. Some Astoria-Ditmars Blvd-bound [N][W] trains are running on the [Q] from 57 St/7 Av to 96 St.','2026-12-08 11:06:37','2026-12-08 11:10:10','2026-12-08 11:07:45',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279712:26','Delays','Downtown [2][5] trains are running with delays after we removed a train from service at 149 St-Hostos.','2026-12-08 11:37:56','2026-12-08 11:37:56','2026-12-08 11:38:01',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279713:26','Delays','[J] trains are delayed in both directions while we investigate why a train''s brakes activated at Jamaica Center-York College.','2026-12-08 11:42:48','2026-12-08 11:42:48','2026-12-08 11:44:04',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
