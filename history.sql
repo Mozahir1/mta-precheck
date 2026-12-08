@@ -1545,6 +1545,14 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:279657:26','A',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279658:26','D',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279659:29','4',29);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279659:29','6',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279659:26','4',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279659:26','6',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279660:29','4',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279660:29','6',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279661:26','E',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279662:29','A',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279661:29','E',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279663:29','3',29);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -2594,7 +2602,13 @@ INSERT INTO "alerts" VALUES('lmm:alert:279654:26','Delays','[A] trains are runni
 INSERT INTO "alerts" VALUES('lmm:alert:279656:26','Delays','[5] trains are running with delays in both directions after we addressed a mechanical problem on a train at Baychester Av.','2026-12-08 00:48:09','2026-12-08 01:06:30','2026-12-08 00:49:53','2026-12-08 01:42:35');
 INSERT INTO "alerts" VALUES('lmm:alert:279657:26','Delays','168 St-bound [A] trains are running with delays after we moved a train that had its brakes activated at 168 St.','2026-12-08 00:52:42','2026-12-08 01:04:58','2026-12-08 00:53:56','2026-12-08 01:42:35');
 INSERT INTO "alerts" VALUES('lmm:alert:279658:26','Delays','Coney Island-Stillwell Av-bound [D] trains are running with delays after an NYPD investigation at Atlantic Av concluded.','2026-12-08 00:53:45','2026-12-08 00:57:11','2026-12-08 00:53:56','2026-12-08 01:42:35');
-INSERT INTO "alerts" VALUES('lmm:alert:279659:29','Stops Skipped','Downtown [4][6] trains are running on the express track from 125 St to Grand Central-42 St while we address a mechanical problem on a train near 125 St.','2026-12-08 01:03:38','2026-12-08 01:03:38','2026-12-08 01:04:05',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279659:29','Stops Skipped','Downtown [4][6] trains are running on the express track from 125 St to Grand Central-42 St while we address a mechanical problem on a train near 125 St.','2026-12-08 01:03:38','2026-12-08 01:03:38','2026-12-08 01:04:05','2026-12-08 01:48:41');
+INSERT INTO "alerts" VALUES('lmm:alert:279659:26','Delays','Downtown [4][6] trains are running with delays after we addressed a mechanical problem on a train near 125 St.','2026-12-08 01:03:38','2026-12-08 01:47:25','2026-12-08 01:48:41','2026-12-08 02:29:18');
+INSERT INTO "alerts" VALUES('lmm:alert:279660:29','Stops Skipped','Uptown [4][6] trains are running on the express track from Grand Central-42 St to 125 St while we address a mechanical problem on a work train at 125 St.','2026-12-08 01:50:49','2026-12-08 01:50:49','2026-12-08 01:52:45',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279661:26','Delays','Downtown [E] trains are delayed while we investigate why a train''s brakes activated at Queens Plaza.','2026-12-08 02:29:16','2026-12-08 02:29:16','2026-12-08 02:29:18','2026-12-08 02:39:26');
+INSERT INTO "alerts" VALUES('lmm:alert:279662:29','Stops Skipped','Queens-bound [A] trains are running express from Euclid Av to Broadway Junction while we conduct track maintenance near Liberty Av.','2026-12-08 02:30:39','2026-12-08 02:30:39','2026-12-08 02:31:20',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279661:29','Stops Skipped','Downtown [E] trains are disrupted in Queens.','2026-12-08 02:29:16','2026-12-08 02:39:17','2026-12-08 02:39:26',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279663:29','Stops Skipped','Downtown [3] trains are running express from 72 St to Times Sq-42 St while we conduct track maintenance from 50 St to Times Sq-42 St.','2026-12-08 02:41:09','2026-12-08 02:41:09','2026-12-08 02:41:27',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
