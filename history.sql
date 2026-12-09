@@ -1716,6 +1716,8 @@ INSERT INTO "alert_lines" VALUES('lmm:planned_work:37015','6',13);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279825:26','R',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279825:29','R',29);
 INSERT INTO "alert_lines" VALUES('lmm:alert:279827:26','1',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279828:29','C',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:279828:29','E',29);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -2880,6 +2882,7 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:37015','Reduced Service','In the B
 INSERT INTO "alerts" VALUES('lmm:alert:279825:26','Delays','Uptown [R] trains are delayed while we request EMS assistance for someone in need on a train at Atlantic Av-Barclays Ctr.','2026-12-09 09:29:23','2026-12-09 09:29:23','2026-12-09 09:31:05','2026-12-09 09:33:07');
 INSERT INTO "alerts" VALUES('lmm:alert:279825:29','Stops Skipped','Uptown [R] trains are running express from 36 St to Atlantic Av-Barclays Ctr.','2026-12-09 09:29:23','2026-12-09 09:32:20','2026-12-09 09:33:07',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:279827:26','Delays','Uptown [1] trains are delayed while we investigate what caused a train''s brakes to activate near 103 St.','2026-12-09 09:36:30','2026-12-09 09:36:30','2026-12-09 09:37:09',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279828:29','Stops Skipped','Uptown [C] express from Canal St to 59 St-Columbus Circle . Uptown [E] express from Canal St to 42 St-Port Authority Bus Terminal.','2026-12-09 09:45:21','2026-12-09 09:45:21','2026-12-09 09:46:04',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
