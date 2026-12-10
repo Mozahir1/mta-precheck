@@ -3081,7 +3081,7 @@ INSERT INTO "alerts" VALUES('lmm:alert:279920:26','Delays','Uptown [1][2] trains
 INSERT INTO "alerts" VALUES('lmm:alert:279927:26','Delays','Flatbush Av-Brooklyn College-bound [2] and New Lots Av-bound [3] are running with delays after we removed a train in need of cleaning from service at Hoyt St.','2026-12-10 06:26:33','2026-12-10 06:26:33','2026-12-10 06:26:50','2026-12-10 07:20:33');
 INSERT INTO "alerts" VALUES('lmm:alert:279934:26','Delays','Uptown [E][F] trains are running with delays after we addressed a door problem on a train at Lexington Av/53 St.','2026-12-10 07:23:23','2026-12-10 07:29:43','2026-12-10 07:24:36',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:279935:26','Delays','Downtown [4][5] trains are running with delays after we addressed a door problem on a train at 125 St.','2026-12-10 07:27:13','2026-12-10 07:27:13','2026-12-10 07:28:40',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:279936:26','Delays','Downtown [N][Q][R][W] trains are delayed while we request EMS assistance for someone on a train at 57 St/7 Av.','2026-12-10 07:32:43','2026-12-10 07:32:43','2026-12-10 07:34:15',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279936:26','Delays','Downtown [N][Q][R][W] trains are running with delays after we requested EMS assistance for someone on a train at 57 St/7 Av.','2026-12-10 07:32:43','2026-12-10 07:46:39','2026-12-10 07:34:15',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
