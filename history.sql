@@ -3038,8 +3038,8 @@ INSERT INTO "alerts" VALUES('lmm:alert:279896:26','Delays','St. George-bound [SI
 INSERT INTO "alerts" VALUES('lmm:alert:279904:26','Delays','[4] trains are running with delays in both directions after we moved a train that had its brakes activated at Woodlawn.','2026-12-09 23:50:37','2026-12-10 00:01:41','2026-12-09 23:52:04','2026-12-10 00:38:46');
 INSERT INTO "alerts" VALUES('lmm:alert:279906:29','Stops Skipped','Norwood-205 St-bound [D] trains are running on the express track from Tremont Av to Bedford Park Blvd.','2026-12-10 00:11:36','2026-12-10 00:11:36','2026-12-10 00:12:23',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:279907:26','Delays','Uptown [D] trains are running with delays after we moved a train that had its brakes activated at 9 Av.','2026-12-10 00:12:14','2026-12-10 00:14:57','2026-12-10 00:12:23','2026-12-10 00:38:46');
-INSERT INTO "alerts" VALUES('lmm:alert:279908:26','Delays','Downtown [1][2][3] trains are delayed due to an NYPD investigation at 96 St.','2026-12-10 00:19:04','2026-12-10 00:19:04','2026-12-10 00:20:30',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:279910:26','Delays','[6] trains are delayed in both directions while EMS responds to a person in need on a train at Pelham Bay Park.','2026-12-10 00:37:41','2026-12-10 00:37:41','2026-12-10 00:38:46',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279908:26','Delays','Downtown [1][2][3] trains are running with delays after an NYPD investigation at 96 St concluded.','2026-12-10 00:19:04','2026-12-10 01:21:17','2026-12-10 00:20:30',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:279910:26','Delays','[6] trains are running with delays in both directions after NYPD/EMS responded to a person in need on a train at Pelham Bay Park.','2026-12-10 00:37:41','2026-12-10 00:49:09','2026-12-10 00:38:46','2026-12-10 01:21:27');
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
