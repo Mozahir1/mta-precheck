@@ -3921,6 +3921,8 @@ INSERT INTO "check_alerts" VALUES(339,'lmm:planned_work:36411');
 INSERT INTO "check_alerts" VALUES(341,'lmm:alert:279963:29');
 INSERT INTO "check_alerts" VALUES(341,'lmm:alert:279962:26');
 INSERT INTO "check_alerts" VALUES(342,'lmm:alert:279964:26');
+INSERT INTO "check_alerts" VALUES(344,'lmm:alert:279966:26');
+INSERT INTO "check_alerts" VALUES(344,'lmm:alert:279963:26');
 CREATE TABLE checks (
     check_id       INTEGER PRIMARY KEY,
     event          TEXT NOT NULL,
@@ -4273,6 +4275,9 @@ INSERT INTO "checks" VALUES(339,'testnum','2026-12-10 13:00:00',60,'1 2 3 4 5 6 
 INSERT INTO "checks" VALUES(340,'gym','2026-12-10 13:00:00',30,'R','2026-12-10 12:30:00',0);
 INSERT INTO "checks" VALUES(341,'testalpha','2026-12-10 13:00:00',30,'A B C D E F G J L M N Q R W Z','2026-12-10 12:30:00',0);
 INSERT INTO "checks" VALUES(342,'testnum','2026-12-10 13:00:00',30,'1 2 3 4 5 6 7','2026-12-10 12:30:00',0);
+INSERT INTO "checks" VALUES(343,'gym','2026-12-10 13:00:00',10,'R','2026-12-10 12:50:18',0);
+INSERT INTO "checks" VALUES(344,'testalpha','2026-12-10 13:00:00',10,'A B C D E F G J L M N Q R W Z','2026-12-10 12:50:18',0);
+INSERT INTO "checks" VALUES(345,'testnum','2026-12-10 13:00:00',10,'1 2 3 4 5 6 7','2026-12-10 12:50:18',0);
 CREATE INDEX alert_lines_by_line ON alert_lines (line);
 CREATE INDEX alerts_by_first_seen ON alerts (first_seen);
 CREATE VIEW alert_durations AS
