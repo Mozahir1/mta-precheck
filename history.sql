@@ -2100,6 +2100,14 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280173:26','6',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280174:26','D',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280176:26','L',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280177:26','L',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280178:26','A',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280179:26','D',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280179:26','N',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280179:26','R',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280178:29','A',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280180:26','Q',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280181:26','A',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280182:26','2',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -3520,7 +3528,13 @@ INSERT INTO "alerts" VALUES('lmm:alert:280171:26','Delays','Uptown [4][5] trains
 INSERT INTO "alerts" VALUES('lmm:alert:280173:26','Delays','Brooklyn Bridge-City Hall-bound [6] trains are running with delays after we removed a train car in need of cleaning from service at Grand Central-42 St.','2026-12-11 22:43:44','2026-12-11 22:45:25','2026-12-11 22:45:19','2026-12-11 22:57:25');
 INSERT INTO "alerts" VALUES('lmm:alert:280174:26','Delays','Uptown [D] trains are running with delays while we work train moves through Manhattan.','2026-12-11 22:55:45','2026-12-11 22:55:45','2026-12-11 22:57:25','2026-12-11 23:57:58');
 INSERT INTO "alerts" VALUES('lmm:alert:280176:26','Delays','Canarsie-Rockaway Pkwy-bound [L] trains are running with delays after we moved a train that had its brakes activated at Atlantic Av.','2026-12-11 23:32:20','2026-12-11 23:40:53','2026-12-11 23:33:45','2026-12-12 00:18:08');
-INSERT INTO "alerts" VALUES('lmm:alert:280177:26','Delays','Canarsie-Rockaway Pkwy-bound [L] trains are delayed while we get medical help for someone at Myrtle-Wyckoff Avs.','2026-12-12 00:18:06','2026-12-12 00:18:06','2026-12-12 00:18:08',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280177:26','Delays','Canarsie-Rockaway Pkwy-bound [L] trains are running with delays after we got medical help for someone at Myrtle-Wyckoff Avs.','2026-12-12 00:18:06','2026-12-12 00:22:44','2026-12-12 00:18:08','2026-12-12 00:42:22');
+INSERT INTO "alerts" VALUES('lmm:alert:280178:26','Delays','Uptown [A] trains are running with delays after we addressed a mechanical problem on a train at 86 St.','2026-12-12 00:41:39','2026-12-12 00:50:16','2026-12-12 00:42:22',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280179:26','Delays','Coney Island-Stillwell Av-bound [D][N] and Bay Ridge-95 St-bound [R] trains are running with delays after we addressed a door problem at Prospect Av.','2026-12-12 00:43:55','2026-12-12 00:43:55','2026-12-12 00:44:23',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280178:29','Stops Skipped','Uptown [A] trains are running on the express track from 59 St-Columbus Circle to 125 St while we address a mechanical problem on a train at 86 St.','2026-12-12 00:41:39','2026-12-12 00:45:34','2026-12-12 00:46:24','2026-12-12 00:50:26');
+INSERT INTO "alerts" VALUES('lmm:alert:280180:26','Delays','Uptown [Q] trains are running with delays after we removed a train car in need of cleaning from service at Church Av.','2026-12-12 00:48:07','2026-12-12 00:48:48','2026-12-12 00:48:25',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280181:26','Delays','Downtown [A] trains are delayed while we safely move crews into place for planned work near 23 St.','2026-12-12 00:51:45','2026-12-12 00:51:45','2026-12-12 00:52:27',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280182:26','Delays','Uptown [2] trains are delayed while we remove a train with a mechanical problem from service at Beverly Rd.','2026-12-12 01:03:01','2026-12-12 01:03:24','2026-12-12 01:04:34',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
