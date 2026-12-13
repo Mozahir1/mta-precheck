@@ -2241,6 +2241,8 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280324:25','D',25);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280324:25','N',25);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280326:26','A',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280326:26','H',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280329:25','E',25);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280329:25','F',25);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -3756,12 +3758,13 @@ INSERT INTO "alerts" VALUES('lmm:alert:280313:26','Delays','[A][H] trains are ru
 INSERT INTO "alerts" VALUES('lmm:alert:280315:26','Delays','Uptown [1] trains are delayed while we address a signal problem at 168 St-Washington Hts.','2026-12-13 05:06:34','2026-12-13 05:06:34','2026-12-13 05:06:50','2026-12-13 06:01:41');
 INSERT INTO "alerts" VALUES('lmm:alert:280316:26','Delays','[A][H] trains are running with delays in both directions after the South Channel Bridge opened, allowing marine traffic to pass.','2026-12-13 05:18:10','2026-12-13 05:35:54','2026-12-13 05:19:01','2026-12-13 06:01:41');
 INSERT INTO "alerts" VALUES('lmm:alert:280318:26','Delays','Flatbush Av-Brooklyn College-bound [2] trains are running with delays after we requested NYPD assistance for someone being disruptive at Park Place.','2026-12-13 05:48:15','2026-12-13 06:03:38','2026-12-13 05:49:28','2026-12-13 07:00:05');
-INSERT INTO "alerts" VALUES('lmm:alert:280320:26','Delays','[5] trains are running with delays in both directions after we removed debris from the track near Eastchester-Dyre Av.','2026-12-13 06:13:18','2026-12-13 08:06:56','2026-12-13 06:13:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280320:26','Delays','[5] trains are running with delays in both directions after we removed debris from the track near Eastchester-Dyre Av.','2026-12-13 06:13:18','2026-12-13 08:06:56','2026-12-13 06:13:52','2026-12-13 09:02:44');
 INSERT INTO "alerts" VALUES('lmm:alert:280320:29','Stops Skipped','Eastchester-Dyre Av-bound [5] trains are running express from E 180 St to Eastchester-Dyre Av. [5] trains are running with severe delays in both directions.','2026-12-13 06:13:18','2026-12-13 07:10:46','2026-12-13 07:00:05','2026-12-13 08:08:22');
 INSERT INTO "alerts" VALUES('lmm:alert:280322:26','Delays','[4] trains are running with delays in both directions after we requested EMS for someone in need of medical assistance on a train at Fulton St.','2026-12-13 07:08:31','2026-12-13 07:35:08','2026-12-13 07:10:13','2026-12-13 07:58:18');
-INSERT INTO "alerts" VALUES('lmm:alert:280324:26','Delays','Uptown [D][N] trains are running with delays after EMS responded to someone in need of medical assistance on a train at Atlantic Av-Barclays Ctr.','2026-12-13 07:58:08','2026-12-13 08:22:44','2026-12-13 07:58:18',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280324:26','Delays','Uptown [D][N] trains are running with delays after EMS responded to someone in need of medical assistance on a train at Atlantic Av-Barclays Ctr.','2026-12-13 07:58:08','2026-12-13 08:22:44','2026-12-13 07:58:18','2026-12-13 09:02:44');
 INSERT INTO "alerts" VALUES('lmm:alert:280324:25','Express to Local','Uptown [D][N] trains are running local from 36 St (Brooklyn) to Atlantic Av-Barclays Ctr.','2026-12-13 07:58:08','2026-12-13 08:10:01','2026-12-13 08:10:23','2026-12-13 08:20:26');
-INSERT INTO "alerts" VALUES('lmm:alert:280326:26','Delays','[A][H] trains are delayed in both directions while the South Channel Bridge opens for marine traffic to pass.','2026-12-13 08:11:55','2026-12-13 08:11:55','2026-12-13 08:12:23',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280326:26','Delays','[A][H] trains are running with delays in both directions after the South Channel Bridge was opened for marine traffic to pass.','2026-12-13 08:11:55','2026-12-13 08:38:46','2026-12-13 08:12:23',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280329:25','Express to Local','Jamaica-bound [E][F] trains are running local from Jackson Heights-Roosevelt Av to Forest Hills-71 Av.','2026-12-13 09:23:54','2026-12-13 09:23:54','2026-12-13 09:24:52',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
