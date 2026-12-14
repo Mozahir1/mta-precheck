@@ -2286,6 +2286,11 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280366:26','2',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280366:26','5',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280366:29','2',29);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280366:29','5',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280368:26','4',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280369:26','2',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280369:26','5',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280369:29','2',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280369:29','5',29);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -3835,8 +3840,11 @@ INSERT INTO "alerts" VALUES('lmm:alert:280359:26','Delays','Broad St-bound [J] t
 INSERT INTO "alerts" VALUES('lmm:alert:280360:26','Delays','Uptown [1] trains are running with delays after we addressed a door problem on a train at 28 St.','2026-12-13 17:01:46','2026-12-13 17:14:15','2026-12-13 17:02:10','2026-12-13 18:02:35');
 INSERT INTO "alerts" VALUES('lmm:alert:280362:29','Stops Skipped','Uptown [1] trains are running express from 34 St-Penn Station to 72 St while we request EMS for someone in need at Times Sq-42 St.','2026-12-13 18:01:29','2026-12-13 18:01:29','2026-12-13 18:02:35','2026-12-13 18:12:39');
 INSERT INTO "alerts" VALUES('lmm:alert:280362:26','Delays','Uptown [1] trains are running with delays after EMS responded to someone in need on a train at Times Sq-42 St.','2026-12-13 18:01:29','2026-12-13 18:43:58','2026-12-13 18:12:39','2026-12-13 20:04:38');
-INSERT INTO "alerts" VALUES('lmm:alert:280366:26','Delays','Downtown [2][5] trains are running with delays after EMS responded to a person in need at West Farms Sq-E Tremont Av.','2026-12-13 20:02:57','2026-12-13 20:18:30','2026-12-13 20:04:38',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280366:26','Delays','Downtown [2][5] trains are running with delays after EMS responded to a person in need at West Farms Sq-E Tremont Av.','2026-12-13 20:02:57','2026-12-13 20:18:30','2026-12-13 20:04:38','2026-12-13 21:02:19');
 INSERT INTO "alerts" VALUES('lmm:alert:280366:29','Stops Skipped','Downtown [2][5] trains are running express from E 180 St to 3 Av/149 St.','2026-12-13 20:02:57','2026-12-13 20:15:28','2026-12-13 20:16:46','2026-12-13 20:18:48');
+INSERT INTO "alerts" VALUES('lmm:alert:280368:26','Delays','[4] trains are running with delays in both directions after we addressed a mechanical problem on a train at Crown Heights-Utica Av.','2026-12-13 21:00:55','2026-12-13 21:19:53','2026-12-13 21:02:19',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280369:26','Delays','[2][5] trains are delayed in both directions while NYPD conducts an investigation on a train at 174 St.','2026-12-13 21:15:30','2026-12-13 21:15:30','2026-12-13 21:16:29','2026-12-13 21:24:34');
+INSERT INTO "alerts" VALUES('lmm:alert:280369:29','Stops Skipped','[2][5] trains are bypassing 174 St in both directions. Use nearby West Farms Sq-E Tremont Av or Freeman St instead.','2026-12-13 21:15:30','2026-12-13 21:24:27','2026-12-13 21:24:34',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
@@ -5242,6 +5250,8 @@ INSERT INTO "checks" VALUES(436,'testalpha','2026-12-13 20:50:00',60,'A B C D E 
 INSERT INTO "checks" VALUES(437,'testnum','2026-12-13 20:50:00',60,'1 2 3 4 5 6 7','2026-12-13 19:50:28',0);
 INSERT INTO "checks" VALUES(438,'testalpha','2026-12-13 20:50:00',30,'A B C D E F G J L M N Q R W Z','2026-12-13 20:20:19',0);
 INSERT INTO "checks" VALUES(439,'testnum','2026-12-13 20:50:00',30,'1 2 3 4 5 6 7','2026-12-13 20:20:19',0);
+INSERT INTO "checks" VALUES(440,'testalpha','2026-12-13 20:50:00',10,'A B C D E F G J L M N Q R W Z','2026-12-13 20:40:04',0);
+INSERT INTO "checks" VALUES(441,'testnum','2026-12-13 20:50:00',10,'1 2 3 4 5 6 7','2026-12-13 20:40:04',0);
 CREATE INDEX alert_lines_by_line ON alert_lines (line);
 CREATE INDEX alerts_by_first_seen ON alerts (first_seen);
 CREATE VIEW alert_durations AS
