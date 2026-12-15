@@ -2465,6 +2465,8 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280550:26','6',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280556:26','E',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280556:26','F',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280558:26','D',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280564:29','E',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280564:29','F',29);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -4130,7 +4132,8 @@ INSERT INTO "alerts" VALUES('lmm:alert:280546:26','Delays','Uptown [D][N][R] tra
 INSERT INTO "alerts" VALUES('lmm:alert:280548:26','Delays','Downtown [6] trains are running with delays after we moved a train that had its brakes activated at Hunts Point Av.','2026-12-14 22:53:27','2026-12-14 23:03:01','2026-12-14 22:54:00','2026-12-14 23:58:49');
 INSERT INTO "alerts" VALUES('lmm:alert:280550:26','Delays','[6] trains are running with delays in both directions after track maintenance near Castle Hill Av concluded.','2026-12-14 23:11:54','2026-12-14 23:13:56','2026-12-14 23:12:14','2026-12-14 23:58:49');
 INSERT INTO "alerts" VALUES('lmm:alert:280556:26','Delays','[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.','2026-12-15 00:01:08','2026-12-15 00:01:08','2026-12-15 00:02:51',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280558:26','Delays','Uptown [D] trains are running with delays after we moved a train that had its brakes activated near 9 Av.','2026-12-15 00:27:22','2026-12-15 00:42:45','2026-12-15 00:29:09',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280558:26','Delays','Uptown [D] trains are running with delays after we moved a train that had its brakes activated near 9 Av.','2026-12-15 00:27:22','2026-12-15 00:42:45','2026-12-15 00:29:09','2026-12-15 01:58:12');
+INSERT INTO "alerts" VALUES('lmm:alert:280564:29','Stops Skipped','Downtown [E][F] trains are running on the express track from Forest Hills-71 Av to Jackson Heights-Roosevelt Av Forest Hills-71 Av while we investigate why a train''s brakes were activated at 63 Dr-Rego Park.','2026-12-15 01:56:56','2026-12-15 01:56:56','2026-12-15 01:58:12',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
