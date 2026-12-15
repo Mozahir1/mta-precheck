@@ -2407,6 +2407,13 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280505:26','Q',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280505:29','Q',29);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280507:26','B',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280503:26','F',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280508:26','A',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280509:26','4',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280509:26','5',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280510:29','N',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280511:29','R',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280511:26','R',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280515:29','J',29);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -4029,12 +4036,18 @@ INSERT INTO "alerts" VALUES('lmm:alert:280493:26','Delays','Brighton Beach-bound
 INSERT INTO "alerts" VALUES('lmm:alert:280494:26','Delays','[4] trains are running with delays in both directions. Dyre Av-bound [5] trains are running with delays.','2026-12-14 16:58:22','2026-12-14 17:28:55','2026-12-14 16:59:30','2026-12-14 17:58:13');
 INSERT INTO "alerts" VALUES('lmm:alert:280495:26','Delays','Uptown [R][W] trains are running with delays after we removed a train with a mechanical problem from service at Cortlandt St.','2026-12-14 16:59:50','2026-12-14 17:30:10','2026-12-14 17:00:00','2026-12-14 17:48:36');
 INSERT INTO "alerts" VALUES('lmm:alert:280499:26','Delays','[J] trains are running with delays in both directions after NYPD responded to someone being disruptive at Jamaica Center-York College.','2026-12-14 17:07:41','2026-12-14 17:30:32','2026-12-14 17:08:07','2026-12-14 17:58:13');
-INSERT INTO "alerts" VALUES('lmm:alert:280500:26','Delays','Downtown [2] trains are running with delays after we removed a train with a mechanical problem from service at E 180 St.','2026-12-14 17:28:03','2026-12-14 17:58:19','2026-12-14 17:28:22',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280503:26','Delays','[E] trains are running with delays in both directions. Jamaica-bound [F] trains are running with delays.','2026-12-14 17:33:09','2026-12-14 18:22:04','2026-12-14 17:34:26',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280500:26','Delays','Downtown [2] trains are running with delays after we removed a train with a mechanical problem from service at E 180 St.','2026-12-14 17:28:03','2026-12-14 17:58:19','2026-12-14 17:28:22','2026-12-14 18:46:49');
+INSERT INTO "alerts" VALUES('lmm:alert:280503:26','Delays','[E] trains are running with delays in both directions. Jamaica-bound [F] trains are running with delays.','2026-12-14 17:33:09','2026-12-14 18:22:04','2026-12-14 17:34:26','2026-12-14 18:42:46');
 INSERT INTO "alerts" VALUES('lmm:alert:280504:26','Delays','Uptown [A][D] trains are running with delays after we moved a train that had its brakes activated near 72 St.','2026-12-14 17:46:59','2026-12-14 18:18:07','2026-12-14 17:48:36','2026-12-14 18:22:31');
-INSERT INTO "alerts" VALUES('lmm:alert:280505:26','Delays','Coney Island-Stillwell Av-bound [Q] trains are delayed while we investigate why a train''s brakes activated near Beverley Rd.','2026-12-14 17:59:50','2026-12-14 17:59:50','2026-12-14 18:00:15','2026-12-14 18:04:18');
-INSERT INTO "alerts" VALUES('lmm:alert:280505:29','Stops Skipped','Coney Island-bound [Q] trains are running express from Prospect Park to Kings Hwy.','2026-12-14 17:59:50','2026-12-14 18:17:51','2026-12-14 18:04:18',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280507:26','Delays','Uptown [B] trains are running with delays after we moved a train that had its brakes activated earlier near Church Av.','2026-12-14 18:20:18','2026-12-14 18:20:18','2026-12-14 18:20:30',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280505:26','Delays','Coney Island-bound [Q] trains are running with delays after we removed debris from the tracks that caused a train''s brakes to activate near Beverley Rd.','2026-12-14 17:59:50','2026-12-14 19:14:48','2026-12-14 18:00:15',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280505:29','Stops Skipped','Coney Island-bound [Q] trains are running express from Prospect Park to Kings Hwy.','2026-12-14 17:59:50','2026-12-14 18:17:51','2026-12-14 18:04:18','2026-12-14 19:15:09');
+INSERT INTO "alerts" VALUES('lmm:alert:280507:26','Delays','Uptown [B] trains are running with delays after we moved a train that had its brakes activated earlier near Church Av.','2026-12-14 18:20:18','2026-12-14 18:20:18','2026-12-14 18:20:30','2026-12-14 18:42:46');
+INSERT INTO "alerts" VALUES('lmm:alert:280508:26','Delays','Uptown [A] trains are running with delays after we addressed a signal problem near 80 St.','2026-12-14 18:27:02','2026-12-14 18:27:02','2026-12-14 18:28:37','2026-12-14 18:42:46');
+INSERT INTO "alerts" VALUES('lmm:alert:280509:26','Delays','Downtown [4][5] trains are running with delays after we moved a train that had its brakes activated earlier near 149 St-Hostos.','2026-12-14 18:29:15','2026-12-14 18:31:18','2026-12-14 18:30:38','2026-12-14 19:11:07');
+INSERT INTO "alerts" VALUES('lmm:alert:280510:29','Stops Skipped','Uptown [N] trains are running express from Kings Hwy to 59 St while we remove a train with a mechanical problem from service at New Utrecht Av.','2026-12-14 18:42:00','2026-12-14 18:42:00','2026-12-14 18:42:46',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280511:29','Stops Skipped','Uptown [R] trains are running express from 36 St to 59 St while we address a signal problem at 59 St.','2026-12-14 18:45:43','2026-12-14 18:45:43','2026-12-14 18:46:49','2026-12-14 18:54:55');
+INSERT INTO "alerts" VALUES('lmm:alert:280511:26','Delays','Uptown [R] trains are running with delays after we addressed a signal problem at 59 St.','2026-12-14 18:45:43','2026-12-14 18:53:30','2026-12-14 18:54:55',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280515:29','Stops Skipped','Broad St-bound [J] trains are running express from Myrtle Av to Marcy Av. Jamaica-bound [J] trains are running local from Marcy Av to Myrtle Av.','2026-12-14 19:09:51','2026-12-14 19:09:51','2026-12-14 19:11:07',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
