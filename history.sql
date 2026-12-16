@@ -4498,7 +4498,7 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:37074','Planned - Stops Skipped','
 INSERT INTO "alerts" VALUES('lmm:planned_work:37073','Planned - Express to Local','In Queens, Manhattan-bound [E] stops at Briarwood and 75 Av','2026-12-11 10:44:55','2026-12-15 09:33:23','2026-12-16 11:18:04',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37072','Planned - Stops Skipped','In Queens, Manhattan-bound [F] skips Sutphin Blvd, Briarwood and 75 Av','2026-12-11 10:43:17','2026-12-15 09:32:37','2026-12-16 11:18:04',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:280745:26','Delays','Uptown [B][Q] trains are running with delays after we moved a work train at Prospect Park.','2026-12-16 11:48:29','2026-12-16 12:18:12','2026-12-16 11:50:18','2026-12-16 12:29:48');
-INSERT INTO "alerts" VALUES('lmm:alert:280747:26','Delays','[E] trains are running with delays in both directions after we moved a train that had its brakes activated at Sutphin Blvd/Archer Av-JFK Airport.','2026-12-16 11:56:31','2026-12-16 12:14:58','2026-12-16 11:58:22',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280747:26','Delays','[E] trains are running with delays in both directions after we moved a train that had its brakes activated at Sutphin Blvd/Archer Av-JFK Airport.','2026-12-16 11:56:31','2026-12-16 12:42:20','2026-12-16 11:58:22',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37086','Planned - Part Suspended','In Brooklyn, no [L] between Myrtle-Wyckoff Avs and Atlantic Av','2026-12-11 12:06:53','2026-12-15 11:04:16','2026-12-16 12:04:26',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37085','Planned - Part Suspended','In Brooklyn, no [D] at Coney Island-Stillwell Av','2026-12-11 12:00:04','2026-12-11 12:05:43','2026-12-16 12:04:26',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37060','Reduced Service','In the Bronx, [2] runs every 16 minutes between Gun Hill Rd and Wakefield-241 St','2026-12-11 09:13:38','2026-12-15 08:37:49','2026-12-16 12:10:30',NULL);
@@ -5587,6 +5587,7 @@ INSERT INTO "check_alerts" VALUES(503,'lmm:planned_work:35124');
 INSERT INTO "check_alerts" VALUES(503,'lmm:planned_work:31498');
 INSERT INTO "check_alerts" VALUES(503,'lmm:planned_work:29949');
 INSERT INTO "check_alerts" VALUES(503,'lmm:planned_work:37122');
+INSERT INTO "check_alerts" VALUES(505,'lmm:alert:280754:26');
 CREATE TABLE checks (
     check_id       INTEGER PRIMARY KEY,
     event          TEXT NOT NULL,
@@ -6100,6 +6101,10 @@ INSERT INTO "checks" VALUES(500,'testalpha','2026-12-16 08:00:00',10,'A B C D E 
 INSERT INTO "checks" VALUES(501,'testnum','2026-12-16 08:00:00',10,'1 2 3 4 5 6 7','2026-12-16 07:50:22',0);
 INSERT INTO "checks" VALUES(502,'testalpha','2026-12-16 13:00:00',60,'A B C D E F G J L M N Q R W Z','2026-12-16 12:00:23',0);
 INSERT INTO "checks" VALUES(503,'testnum','2026-12-16 13:00:00',60,'1 2 3 4 5 6 7','2026-12-16 12:00:23',0);
+INSERT INTO "checks" VALUES(504,'testalpha','2026-12-16 13:00:00',30,'A B C D E F G J L M N Q R W Z','2026-12-16 12:30:20',0);
+INSERT INTO "checks" VALUES(505,'testnum','2026-12-16 13:00:00',30,'1 2 3 4 5 6 7','2026-12-16 12:30:20',0);
+INSERT INTO "checks" VALUES(506,'testalpha','2026-12-16 13:00:00',10,'A B C D E F G J L M N Q R W Z','2026-12-16 12:50:28',0);
+INSERT INTO "checks" VALUES(507,'testnum','2026-12-16 13:00:00',10,'1 2 3 4 5 6 7','2026-12-16 12:50:28',0);
 CREATE INDEX alert_lines_by_line ON alert_lines (line);
 CREATE INDEX alerts_by_first_seen ON alerts (first_seen);
 CREATE VIEW alert_durations AS
