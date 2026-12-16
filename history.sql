@@ -2718,6 +2718,38 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280762:26','F',26);
 INSERT INTO "alert_lines" VALUES('lmm:planned_work:37076','A',14);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280764:26','J',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280764:26','M',26);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37084','N',16);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37082','W',18);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37080','F',16);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37109','SI',7);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37097','B',1);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37096','W',1);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37095','Z',1);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','1',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','2',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','3',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','4',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','5',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','6',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','7',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','A',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','C',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','D',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','E',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','F',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','FS',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','G',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','GS',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','H',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','J',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','L',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','M',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','N',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','Q',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37098','R',8);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37088','N',16);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280772:26','2',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280772:26','3',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -2784,7 +2816,7 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:36553','Planned - Reroute','In Low
 INSERT INTO "alerts" VALUES('lmm:planned_work:36548','Planned - Part Suspended','No [N] between Queensboro Plaza, Queens and Times Sq-42 St, Manhattan','2026-11-13 09:15:42','2026-11-18 12:42:08','2026-11-27 22:23:52','2026-12-16 06:18:48');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36547','Reduced Service','[J] trains run every 10 minutes','2026-11-13 09:14:40','2026-12-15 07:42:01','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36545','Planned - Stops Skipped','In Brooklyn, Manhattan-bound [J] skips Chauncey St, Halsey St, Gates Av and Kosciuszko St','2026-11-13 09:10:56','2026-12-01 11:29:06','2026-11-27 22:23:52',NULL);
-INSERT INTO "alerts" VALUES('lmm:planned_work:36544','Reduced Service','In Brooklyn, [L] runs every 16 minutes between Canarsie-Rockaway Pkwy and Broadway Junction','2026-11-13 09:08:38','2026-12-16 10:04:29','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:36544','Reduced Service','In Brooklyn, [L] runs every 16 minutes between Canarsie-Rockaway Pkwy and Broadway Junction','2026-11-13 09:08:38','2026-12-16 14:56:16','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36543','Planned - Express to Local','In Brooklyn, Manhattan-bound [B] stops at Neck Rd and Avenue U','2026-11-13 09:03:04','2026-11-18 12:39:00','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36542','Planned - Stops Skipped','In Brooklyn, Coney Island-bound [Q] skips Parkside Av, Beverley Rd, Cortelyou Rd, Avenue H, Avenue J and Avenue M','2026-11-13 09:01:40','2026-11-18 12:38:32','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36541','Planned - Part Suspended','In Brooklyn, no [Q] between Brighton Beach and Coney Island-Stillwell Av','2026-11-13 08:59:01','2026-11-18 12:38:08','2026-11-27 22:23:52','2026-12-04 11:59:10');
@@ -4526,17 +4558,27 @@ INSERT INTO "alerts" VALUES('lmm:alert:280754:26','Delays','Downtown [4] trains 
 INSERT INTO "alerts" VALUES('lmm:planned_work:37067','Reduced Service','[6] runs every 8 minutes','2026-12-11 10:21:00','2026-12-16 14:20:34','2026-12-16 12:29:48',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37066','Reduced Service','[5] runs every 20 minutes','2026-12-11 10:19:28','2026-12-16 14:20:45','2026-12-16 12:29:48',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37065','Planned - Stops Skipped','In Manhattan, uptown [4] local and [6] skip 51 St, 68 St, 77 St, 96 St, 103 St, 110 St and 116 St','2026-12-11 10:16:52','2026-12-16 14:20:22','2026-12-16 12:29:48',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280759:26','Delays','Uptown [4][5] trains are running with delays after we removed a train with a mechanical problem from service at Atlantic Av-Barclays Ctr.','2026-12-16 13:47:23','2026-12-16 14:18:46','2026-12-16 13:48:54',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280759:26','Delays','Uptown [4][5] trains are running with delays after we removed a train with a mechanical problem from service at Atlantic Av-Barclays Ctr.','2026-12-16 13:47:23','2026-12-16 14:18:46','2026-12-16 13:48:54','2026-12-16 14:36:15');
 INSERT INTO "alerts" VALUES('lmm:alert:280760:26','Delays','Jamaica-bound [J] and [M] trains in both directions are running with delays while we conduct track maintenance near Myrtle Av.','2026-12-16 13:53:25','2026-12-16 13:59:54','2026-12-16 13:54:57','2026-12-16 14:18:37');
-INSERT INTO "alerts" VALUES('lmm:alert:280762:26','Delays','There is no [E] train service between Briarwood and Jamaica Center-York College . [F] trains are running with delays in both directions.','2026-12-16 13:58:08','2026-12-16 14:28:18','2026-12-16 13:58:58',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280762:26','Delays','[E][F] trains are running with delays in both directions after emergency teams responded to someone who was struck by a train at Sutphin Blvd/Archer Av-JFK Airport.','2026-12-16 13:58:08','2026-12-16 15:21:20','2026-12-16 13:58:58',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37063','Planned - Stops Skipped','In Brooklyn, New Lots Av-bound [3] and Utica Av/New Lots Av-bound [4] run express from Atlantic Av-Barclays Ctr to Crown Hts-Utica Av','2026-12-11 10:02:41','2026-12-16 14:04:43','2026-12-16 14:06:32',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280763:26','Delays','Downtown [2][3] trains are running with delays while we address a signal problem near 96 St.','2026-12-16 14:10:20','2026-12-16 14:24:11','2026-12-16 14:10:33',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280763:26','Delays','Downtown [2][3] trains are running with delays while we address a signal problem near 96 St. Some downtown [2] via [5] from 149 St-Hostos to Nevins St.','2026-12-16 14:10:20','2026-12-16 14:43:38','2026-12-16 14:10:33',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37070','Reduced Service','[2] runs every 12 minutes','2026-12-11 10:36:50','2026-12-16 14:09:42','2026-12-16 14:10:33',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37069','Planned - Stops Skipped','In the Bronx, Wakefield-bound [2] skips 219 St, 225 St, 233 St and Nereid Av','2026-12-11 10:34:33','2026-12-16 14:09:20','2026-12-16 14:10:33',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37071','Planned - Stops Skipped','In the Bronx, Wakefield-bound [2] skips 219 St, 225 St, 233 St and Nereid Av','2026-12-11 10:39:03','2026-12-16 14:10:22','2026-12-16 14:12:34',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280762:34','Part Suspended','There is no [E] train service between Briarwood and Jamaica Center-York College . [F] trains are running with delays in both directions.','2026-12-16 13:58:08','2026-12-16 14:28:18','2026-12-16 14:14:35',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280762:34','Part Suspended','There is no [E] train service between Briarwood and Jamaica Center-York College . [F] trains are running with delays in both directions.','2026-12-16 13:58:08','2026-12-16 14:28:18','2026-12-16 14:14:35','2026-12-16 14:58:24');
 INSERT INTO "alerts" VALUES('lmm:planned_work:37076','Planned - Express to Local','In Brooklyn, [A] stops in both directions at Shepherd Av, Van Siclen Av, Liberty Av, Rockaway Av and Ralph Av','2026-12-11 11:04:25','2026-12-16 08:34:02','2026-12-16 14:16:36',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:280764:26','Delays','Jamaica-bound [J] and [M] trains in both directions are running with delays while we conduct track maintenance near Myrtle Av.','2026-12-16 14:17:19','2026-12-16 14:18:54','2026-12-16 14:18:37','2026-12-16 14:28:41');
+INSERT INTO "alerts" VALUES('lmm:planned_work:37084','Planned - Stops Skipped','In Queens, Astoria-bound [N] skips 39 Av-Dutch Kills, 36 Av, Broadway and 30 Av','2026-12-11 11:56:50','2026-12-15 10:05:32','2026-12-16 14:36:15',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37082','Planned - Reroute','No [W] between 57 St-7 Av, Manhattan and Astoria-Ditmars Blvd, Queens - take the [N] instead','2026-12-11 11:55:50','2026-12-15 10:04:38','2026-12-16 14:36:15',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37080','Planned - Stops Skipped','In Brooklyn, Coney Island-bound [F] skips Avenue I, Bay Pkwy, Avenue N, and Avenue P','2026-12-11 11:32:46','2026-12-16 08:35:50','2026-12-16 14:36:15',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37109','Saturday Schedule','[SIR] Staten Island Railway runs on a Sunday schedule for Christmas Day','2026-12-15 09:14:30','2026-12-16 14:44:08','2026-12-16 14:44:19',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37097','No Scheduled Service','[B] service is not operating because subways are running on a Sunday schedule for Christmas Day','2026-12-11 15:36:23','2026-12-16 14:42:51','2026-12-16 14:44:19',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37096','No Scheduled Service','[W] service is not operating because subways are running on a Sunday schedule for Christmas Day','2026-12-11 15:32:36','2026-12-16 14:43:15','2026-12-16 14:44:19',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37095','No Scheduled Service','[Z] service is not operating because subways are running on a Sunday schedule for Christmas Day','2026-12-11 15:30:58','2026-12-16 14:43:32','2026-12-16 14:44:19',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37098','Sunday Schedule','Subways operate on a Sunday Schedule for Christmas Day','2026-12-11 15:37:19','2026-12-16 14:45:00','2026-12-16 14:46:19',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37088','Planned - Stops Skipped','In Queens, Astoria-bound [N] skips 39 Av-Dutch Kills, 36 Av, Broadway and 30 Av','2026-12-11 12:19:57','2026-12-15 11:11:03','2026-12-16 14:46:19',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280772:26','Delays','Downtown [2][3] trains are delayed while we remove a train with a door problem from service at 96 St.','2026-12-16 15:24:46','2026-12-16 15:24:46','2026-12-16 15:26:36',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
@@ -6136,6 +6178,7 @@ INSERT INTO "checks" VALUES(506,'testalpha','2026-12-16 13:00:00',10,'A B C D E 
 INSERT INTO "checks" VALUES(507,'testnum','2026-12-16 13:00:00',10,'1 2 3 4 5 6 7','2026-12-16 12:50:28',0);
 INSERT INTO "checks" VALUES(508,'school','2026-12-16 15:00:00',60,'6','2026-12-16 14:00:29',0);
 INSERT INTO "checks" VALUES(509,'school','2026-12-16 15:00:00',30,'6','2026-12-16 14:30:11',0);
+INSERT INTO "checks" VALUES(510,'school','2026-12-16 15:00:00',10,'6','2026-12-16 14:50:21',0);
 CREATE INDEX alert_lines_by_line ON alert_lines (line);
 CREATE INDEX alerts_by_first_seen ON alerts (first_seen);
 CREATE VIEW alert_durations AS
