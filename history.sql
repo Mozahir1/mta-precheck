@@ -2656,6 +2656,8 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280702:26','4',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280703:26','1',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280711:26','2',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280711:26','3',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280715:26','N',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280715:26','W',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -4430,7 +4432,8 @@ INSERT INTO "alerts" VALUES('lmm:alert:280701:26','Delays','Manhattan-bound [F] 
 INSERT INTO "alerts" VALUES('lmm:alert:280700:26','Delays','Uptown [Q] trains are running with delays after we moved a train that had its brakes activated near Kings Hwy.','2026-12-16 03:04:14','2026-12-16 03:16:54','2026-12-16 03:18:29','2026-12-16 03:42:49');
 INSERT INTO "alerts" VALUES('lmm:alert:280702:26','Delays','Uptown [4] trains are running with delays after we addressed a signal problem near Atlantic Av-Barclays Ctr.','2026-12-16 03:42:18','2026-12-16 04:12:48','2026-12-16 03:42:49','2026-12-16 04:43:36');
 INSERT INTO "alerts" VALUES('lmm:alert:280703:26','Delays','Downtown [1] trains are running with delays after we moved a train that had its brakes activated at 191 St.','2026-12-16 04:41:39','2026-12-16 04:48:40','2026-12-16 04:43:36','2026-12-16 06:18:48');
-INSERT INTO "alerts" VALUES('lmm:alert:280711:26','Delays','Uptown [2][3] trains are delayed while we request NYPD assistance at 110 St-Malcolm X Plaza.','2026-12-16 06:17:32','2026-12-16 06:17:32','2026-12-16 06:18:48',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280711:26','Delays','[2][3] trains are running with delays in both directions after we requested NYPD assistance at 110 St-Malcolm X Plaza.','2026-12-16 06:17:32','2026-12-16 06:29:01','2026-12-16 06:18:48',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280715:26','Delays','Downtown [N][W] trains are running with delays after we moved a train that had its brakes activated near 39 Av-Dutch Kills.','2026-12-16 06:43:10','2026-12-16 06:47:32','2026-12-16 06:45:08',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
