@@ -2697,6 +2697,10 @@ INSERT INTO "alert_lines" VALUES('lmm:planned_work:37059','1',20);
 INSERT INTO "alert_lines" VALUES('lmm:planned_work:37058','1',16);
 INSERT INTO "alert_lines" VALUES('lmm:planned_work:37061','4',16);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280754:26','4',26);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37067','6',13);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37066','5',13);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37065','4',16);
+INSERT INTO "alert_lines" VALUES('lmm:planned_work:37065','6',16);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -4493,7 +4497,7 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:37075','Planned - Express to Local
 INSERT INTO "alerts" VALUES('lmm:planned_work:37074','Planned - Stops Skipped','In Queens, Jamaica-bound [F] skips 75 Av, Briarwood and Sutphin Blvd','2026-12-11 10:47:44','2026-12-15 09:34:05','2026-12-16 11:18:04',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37073','Planned - Express to Local','In Queens, Manhattan-bound [E] stops at Briarwood and 75 Av','2026-12-11 10:44:55','2026-12-15 09:33:23','2026-12-16 11:18:04',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37072','Planned - Stops Skipped','In Queens, Manhattan-bound [F] skips Sutphin Blvd, Briarwood and 75 Av','2026-12-11 10:43:17','2026-12-15 09:32:37','2026-12-16 11:18:04',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280745:26','Delays','Uptown [B][Q] trains are running with delays after we moved a work train at Prospect Park.','2026-12-16 11:48:29','2026-12-16 12:18:12','2026-12-16 11:50:18',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280745:26','Delays','Uptown [B][Q] trains are running with delays after we moved a work train at Prospect Park.','2026-12-16 11:48:29','2026-12-16 12:18:12','2026-12-16 11:50:18','2026-12-16 12:29:48');
 INSERT INTO "alerts" VALUES('lmm:alert:280747:26','Delays','[E] trains are running with delays in both directions after we moved a train that had its brakes activated at Sutphin Blvd/Archer Av-JFK Airport.','2026-12-16 11:56:31','2026-12-16 12:14:58','2026-12-16 11:58:22',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37086','Planned - Part Suspended','In Brooklyn, no [L] between Myrtle-Wyckoff Avs and Atlantic Av','2026-12-11 12:06:53','2026-12-15 11:04:16','2026-12-16 12:04:26',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37085','Planned - Part Suspended','In Brooklyn, no [D] at Coney Island-Stillwell Av','2026-12-11 12:00:04','2026-12-11 12:05:43','2026-12-16 12:04:26',NULL);
@@ -4502,6 +4506,9 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:37059','Planned - Part Suspended',
 INSERT INTO "alerts" VALUES('lmm:planned_work:37058','Planned - Stops Skipped','In the Bronx and Upper Manhattan, downtown [1] skips 238 St, 231 St and Marble Hill-225 St','2026-12-11 09:01:54','2026-12-15 14:53:52','2026-12-16 12:10:30',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:37061','Planned - Stops Skipped','In the Bronx, Woodlawn-bound [4] skips 183 St, Fordham Rd, Kingsbridge Rd and Bedford Park Blvd-Lehman College','2026-12-11 09:21:19','2026-12-15 15:00:34','2026-12-16 12:12:31',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:280754:26','Delays','Downtown [4] trains are running with delays after we conducted track maintenance in the Bronx.','2026-12-16 12:13:47','2026-12-16 12:24:15','2026-12-16 12:14:31',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37067','Reduced Service','[6] runs every 8 minutes','2026-12-11 10:21:00','2026-12-15 09:07:21','2026-12-16 12:29:48',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37066','Reduced Service','[5] runs every 20 minutes','2026-12-11 10:19:28','2026-12-15 09:06:39','2026-12-16 12:29:48',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:37065','Planned - Stops Skipped','In Manhattan, uptown [4] local and [6] skip 51 St, 68 St, 77 St, 96 St, 103 St, 110 St and 116 St','2026-12-11 10:16:52','2026-12-15 09:09:25','2026-12-16 12:29:48',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
