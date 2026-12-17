@@ -2842,6 +2842,18 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280874:26','Q',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280876:26','B',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280876:26','D',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280879:29','6',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280879:26','6X',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280879:26','6',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280883:26','4',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280883:26','5',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280884:29','4',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280884:29','5',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280884:26','4',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280884:26','5',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280885:26','B',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280885:26','D',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280886:29','1',29);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280887:26','R',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -2908,7 +2920,7 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:36553','Planned - Reroute','In Low
 INSERT INTO "alerts" VALUES('lmm:planned_work:36548','Planned - Part Suspended','No [N] between Queensboro Plaza, Queens and Times Sq-42 St, Manhattan','2026-11-13 09:15:42','2026-11-18 12:42:08','2026-11-27 22:23:52','2026-12-16 06:18:48');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36547','Reduced Service','[J] trains run every 10 minutes','2026-11-13 09:14:40','2026-12-15 07:42:01','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36545','Planned - Stops Skipped','In Brooklyn, Manhattan-bound [J] skips Chauncey St, Halsey St, Gates Av and Kosciuszko St','2026-11-13 09:10:56','2026-12-01 11:29:06','2026-11-27 22:23:52',NULL);
-INSERT INTO "alerts" VALUES('lmm:planned_work:36544','Reduced Service','In Brooklyn, [L] runs every 16 minutes between Canarsie-Rockaway Pkwy and Broadway Junction','2026-11-13 09:08:38','2026-12-16 14:56:16','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:36544','Reduced Service','In Brooklyn, [L] runs every 16 minutes between Canarsie-Rockaway Pkwy and Broadway Junction','2026-11-13 09:08:38','2026-12-17 10:01:10','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36543','Planned - Express to Local','In Brooklyn, Manhattan-bound [B] stops at Neck Rd and Avenue U','2026-11-13 09:03:04','2026-11-18 12:39:00','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36542','Planned - Stops Skipped','In Brooklyn, Coney Island-bound [Q] skips Parkside Av, Beverley Rd, Cortelyou Rd, Avenue H, Avenue J and Avenue M','2026-11-13 09:01:40','2026-11-18 12:38:32','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36541','Planned - Part Suspended','In Brooklyn, no [Q] between Brighton Beach and Coney Island-Stillwell Av','2026-11-13 08:59:01','2026-11-18 12:38:08','2026-11-27 22:23:52','2026-12-04 11:59:10');
@@ -2920,7 +2932,7 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:36532','Planned - Stops Skipped','
 INSERT INTO "alerts" VALUES('lmm:planned_work:36531','Planned - Stops Skipped','In Brooklyn, Manhattan-bound [F] skips Fort Hamilton Pkwy, 15 St-Prospect Park, 4 Av-9 St, Smith-9 Sts, Carroll St and Bergen St','2026-11-12 15:34:23','2026-11-18 12:23:20','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36529','Planned - Part Suspended','In Brooklyn, no [G] between Hoyt-Schermerhorn Sts and Church Av','2026-11-12 15:10:37','2026-11-19 10:44:37','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:36528','Planned - Part Suspended','No [G] between Bedford-Nostrand Avs and Court Sq','2026-11-12 15:05:56','2026-12-15 07:21:08','2026-11-27 22:23:52','2026-12-16 06:18:48');
-INSERT INTO "alerts" VALUES('lmm:planned_work:36527','Planned - Reroute','In Lower Manhattan and Brooklyn, no Coney Island-bound [F] at Broadway-Lafayette St, 2 Av, Delancey St-Essex St, East Broadway and York St','2026-11-12 15:01:12','2026-11-18 12:19:24','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:36527','Planned - Reroute','In Lower Manhattan and Brooklyn, no Coney Island-bound [F] at Broadway-Lafayette St, 2 Av, Delancey St-Essex St, East Broadway and York St','2026-11-12 15:01:12','2026-11-18 12:19:24','2026-11-27 22:23:52','2026-12-17 09:14:52');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36526','Boarding Change','In Manhattan, all uptown [F] at 42 St-Bryant Park and 47-50 Sts-Rockefeller Ctr board from the express track','2026-11-12 14:58:42','2026-11-18 12:18:58','2026-11-27 22:23:52','2026-12-16 06:18:48');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36524','Boarding Change','In Manhattan, all downtown [F] at 47-50 Sts-Rockefeller Ctr and 42 St-Bryant Park board from the express track','2026-11-12 14:56:21','2026-11-18 12:18:35','2026-11-27 22:23:52','2026-12-15 05:14:47');
 INSERT INTO "alerts" VALUES('lmm:planned_work:36523','Planned - Stops Skipped','In Brooklyn, some Coney Island-bound [F] and some Church Av-bound [G] trains will skip 4 Av/9 St, 15 St-Prospect Park, and Fort Hamilton Pkwy','2026-11-12 14:50:38','2026-12-16 09:59:31','2026-11-27 22:23:52',NULL);
@@ -4718,12 +4730,19 @@ INSERT INTO "alerts" VALUES('lmm:alert:280855:26','Delays','[A] trains are runni
 INSERT INTO "alerts" VALUES('lmm:alert:280847:26','Delays','Downtown [4][6] trains are running with delays after track maintenance near 125 St concluded.','2026-12-17 02:55:29','2026-12-17 04:48:38','2026-12-17 04:49:16','2026-12-17 06:54:32');
 INSERT INTO "alerts" VALUES('lmm:alert:280856:26','Delays','Uptown [1] trains are running with delays after we addressed a mechanical problem on a train at 116 St-Columbia University.','2026-12-17 04:58:06','2026-12-17 05:10:24','2026-12-17 04:59:20','2026-12-17 06:54:32');
 INSERT INTO "alerts" VALUES('lmm:alert:280865:26','Delays','[L] trains are running with delays in both directions while NYPD conducts an investigation at Canarsie-Rockaway Pkwy.','2026-12-17 06:53:44','2026-12-17 06:53:44','2026-12-17 06:54:32','2026-12-17 07:18:16');
-INSERT INTO "alerts" VALUES('lmm:alert:280870:26','Delays','Court Sq-bound [G] trains are running with delays after we requested NYPD assistance for a person being disruptive on a train at Bedford-Nostrand Avs.','2026-12-17 08:16:42','2026-12-17 08:38:05','2026-12-17 08:18:20',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280870:26','Delays','Court Sq-bound [G] trains are running with delays after we requested NYPD assistance for a person being disruptive on a train at Bedford-Nostrand Avs.','2026-12-17 08:16:42','2026-12-17 08:38:05','2026-12-17 08:18:20','2026-12-17 09:06:47');
 INSERT INTO "alerts" VALUES('lmm:alert:280872:26','Delays','Downtown [C][E] trains are running with delays after we assisted someone in need on a train at Canal St.','2026-12-17 08:34:09','2026-12-17 08:40:40','2026-12-17 08:34:28','2026-12-17 08:54:39');
 INSERT INTO "alerts" VALUES('lmm:alert:280873:26','Delays','Downtown [F] and Middle Village-Metropolitan Av-bound [M] trains are running with delays after we addressed a signal problem near Broadway-Lafayette St.','2026-12-17 08:37:27','2026-12-17 08:40:09','2026-12-17 08:38:30','2026-12-17 08:54:39');
 INSERT INTO "alerts" VALUES('lmm:alert:280874:26','Delays','Uptown [B][Q] trains are running with delays while we address a signal problem near 7 Av.','2026-12-17 08:41:40','2026-12-17 08:41:40','2026-12-17 08:42:32',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280876:26','Delays','Uptown [B][D] trains are running with delays after we addressed a door problem on a train at W 4 St-Wash Sq.','2026-12-17 08:52:40','2026-12-17 08:53:05','2026-12-17 08:54:39',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:280879:29','Stops Skipped','Downtown [6] trains are running express from Parkchester to Hunts Point Av while we investigate a report of smoke near Parkchester.','2026-12-17 08:58:10','2026-12-17 08:58:10','2026-12-17 08:58:41',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280876:26','Delays','Uptown [B][D] trains are running with delays after we addressed a door problem on a train at W 4 St-Wash Sq.','2026-12-17 08:52:40','2026-12-17 09:06:18','2026-12-17 08:54:39','2026-12-17 09:16:53');
+INSERT INTO "alerts" VALUES('lmm:alert:280879:29','Stops Skipped','Downtown [6] trains are running express from Parkchester to Hunts Point Av . Expect downtown [6X] delays.','2026-12-17 08:58:10','2026-12-17 09:00:45','2026-12-17 08:58:41','2026-12-17 09:16:53');
+INSERT INTO "alerts" VALUES('lmm:alert:280879:26','Delays','Downtown [6][6X] trains are running with delays after FDNY extinguished a track fire near Parkchester.','2026-12-17 08:58:10','2026-12-17 09:15:37','2026-12-17 09:02:45','2026-12-17 09:47:09');
+INSERT INTO "alerts" VALUES('lmm:alert:280883:26','Delays','Downtown [4][5] trains are running with delays after we requested EMS assistance for someone on a train at Bowling Green.','2026-12-17 09:17:04','2026-12-17 09:37:08','2026-12-17 09:18:54','2026-12-17 09:55:14');
+INSERT INTO "alerts" VALUES('lmm:alert:280884:29','Stops Skipped','Downtown [4][5] trains are bypassing 138 St-Grand Concourse while we remove a train with a mechanical problem from service at that station.','2026-12-17 09:23:50','2026-12-17 09:23:50','2026-12-17 09:24:57','2026-12-17 09:26:58');
+INSERT INTO "alerts" VALUES('lmm:alert:280884:26','Delays','Downtown [4][5] trains have resumed stopping at 138 St-Grand Concourse after we removed a train with a mechanical problem from service at that station.','2026-12-17 09:23:50','2026-12-17 09:25:07','2026-12-17 09:26:58','2026-12-17 09:39:05');
+INSERT INTO "alerts" VALUES('lmm:alert:280885:26','Delays','Downtown [B][D] trains are running with delays after we investigated a train with a door problem at Grand St.','2026-12-17 09:48:35','2026-12-17 09:48:35','2026-12-17 09:49:11','2026-12-17 09:59:16');
+INSERT INTO "alerts" VALUES('lmm:alert:280886:29','Stops Skipped','Uptown [1] trains are running express from 215 St to Van Cortlandt Park-242 St while we investigate why a train''s brakes were activated at Marble Hill-225 St.','2026-12-17 09:49:51','2026-12-17 09:49:51','2026-12-17 09:51:12',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280887:26','Delays','Bay Ridge-95 St-bound [R] trains are running with delays while we address a signal malfunction near 36 St','2026-12-17 09:53:30','2026-12-17 09:53:30','2026-12-17 09:55:14',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
