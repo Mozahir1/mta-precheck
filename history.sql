@@ -2818,6 +2818,8 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280841:2','N',2);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280841:2','Q',2);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280841:2','R',2);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280840:26','E',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280842:26','E',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280842:26','F',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -4683,6 +4685,7 @@ INSERT INTO "alerts" VALUES('lmm:alert:280832:26','Delays','Canarsie-Rockaway Pk
 INSERT INTO "alerts" VALUES('lmm:alert:280836:26','Delays','Court Sq-bound [G] trains are running with delays after we moved a train that had its brakes activated at 21 St.','2026-12-16 23:34:40','2026-12-17 00:00:45','2026-12-16 23:34:54','2026-12-17 00:31:17');
 INSERT INTO "alerts" VALUES('lmm:alert:280840:26','Delays','[E][F] trains are running with delays in both directions after we removed debris from the track at 169 St.','2026-12-17 00:19:28','2026-12-17 00:51:02','2026-12-17 00:21:13','2026-12-17 01:25:46');
 INSERT INTO "alerts" VALUES('lmm:alert:280841:2','Information Outage','Train arrival information is unavailable for [A][E][D][F][M][N][Q][R][G][J][L][FS] trains. We will continue to provide real-time alerts here.','2026-12-17 00:29:39','2026-12-17 00:29:39','2026-12-17 00:31:17','2026-12-17 00:47:25');
+INSERT INTO "alerts" VALUES('lmm:alert:280842:26','Delays','[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.','2026-12-17 02:04:43','2026-12-17 02:04:49','2026-12-17 02:06:03',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
