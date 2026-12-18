@@ -2935,6 +2935,9 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:280951:26','C',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280952:26','7',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280954:26','N',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:280954:26','Q',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280959:26','6',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280960:26','E',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:280960:26','F',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -3155,7 +3158,7 @@ INSERT INTO "alerts" VALUES('lmm:planned_work:29949','Planned - Stops Skipped','
 INSERT INTO "alerts" VALUES('lmm:planned_work:29169','Boarding Change','In Queens, all [7] trains at Vernon Blvd-Jackson Av and Hunters Point Av board from the Manhattan-bound platform','2025-12-05 14:16:19','2026-12-08 04:12:54','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:29166','Boarding Change','In Queens, all [7] trains at Vernon Blvd-Jackson Av and Hunters Point Av board from the Manhattan-bound platform','2025-12-05 12:42:00','2026-12-14 00:52:21','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:29084','Boarding Change','In Queens, all [7] trains at Hunters Point Av and Vernon Blvd-Jackson Av board from the Flushing-bound platform','2025-12-01 09:21:08','2026-12-16 04:25:38','2026-11-27 22:23:52',NULL);
-INSERT INTO "alerts" VALUES('lmm:planned_work:29082','Boarding Change','In Manhattan, all [L] trains at 1 Av and 3 Av board from the Brooklyn-bound platform','2025-12-01 08:46:25','2026-12-11 03:11:47','2026-11-27 22:23:52',NULL);
+INSERT INTO "alerts" VALUES('lmm:planned_work:29082','Boarding Change','In Manhattan, all [L] trains at 1 Av and 3 Av board from the Brooklyn-bound platform','2025-12-01 08:46:25','2026-12-17 23:41:28','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:planned_work:29070','Boarding Change','In Manhattan, all [L] trains at 3 Av and 1 Av board from the 8 Av-bound platform','2025-11-26 15:03:39','2026-12-03 04:16:18','2026-11-27 22:23:52',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:278317:26','Delays','Uptown [R] trains are running with delays after we addressed a signal problem at Jay St-MetroTech.','2026-11-27 23:31:49','2026-11-27 23:31:49','2026-11-27 23:32:46','2026-11-27 23:59:06');
 INSERT INTO "alerts" VALUES('lmm:alert:278318:26','Delays','Coney Island-Stillwell Av-bound [F] trains are running with delays after NYPD conducted an investigation on a train at Jay St-MetroTech.','2026-11-27 23:47:19','2026-11-27 23:58:32','2026-11-27 23:48:58','2026-11-28 00:31:31');
@@ -4877,8 +4880,10 @@ INSERT INTO "alerts" VALUES('lmm:alert:280940:26','Delays','[E] trains are runni
 INSERT INTO "alerts" VALUES('lmm:alert:280946:26','Delays','Downtown [N][W] trains are running with delays after we removed a train with a door problem from service at 30 Av.','2026-12-17 20:34:35','2026-12-17 21:08:16','2026-12-17 20:36:30','2026-12-17 21:26:38');
 INSERT INTO "alerts" VALUES('lmm:alert:280948:26','Delays','Uptown [N] trains are running with delays after we moved a train that had its brakes activated at 86 St.','2026-12-17 20:52:05','2026-12-17 22:09:26','2026-12-17 20:52:11','2026-12-17 22:40:06');
 INSERT INTO "alerts" VALUES('lmm:alert:280951:26','Delays','Downtown [A][C] trains are running with delays after we removed a train car in need of cleaning from service at Jay St-MetroTech.','2026-12-17 21:26:25','2026-12-17 21:40:12','2026-12-17 21:26:38','2026-12-17 21:53:30');
-INSERT INTO "alerts" VALUES('lmm:alert:280952:26','Delays','[7] trains are running with delays in both directions after a train with a door problem was removed from service at Junction Blvd.','2026-12-17 21:31:17','2026-12-17 22:38:06','2026-12-17 21:32:42',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280952:26','Delays','[7] trains are running with delays in both directions after a train with a door problem was removed from service at Junction Blvd.','2026-12-17 21:31:17','2026-12-17 22:38:06','2026-12-17 21:32:42','2026-12-17 23:42:52');
 INSERT INTO "alerts" VALUES('lmm:alert:280954:26','Delays','Downtown [N][Q] trains are running with delays after someone being disruptive pulled the brake cord on a train at 34 St-Herald Sq.','2026-12-17 21:51:29','2026-12-17 22:09:32','2026-12-17 21:53:30','2026-12-17 22:40:06');
+INSERT INTO "alerts" VALUES('lmm:alert:280959:26','Delays','[6] trains are delayed in both directions while we request EMS assistance for a person in need on a train at Pelham Bay Park.','2026-12-18 00:17:50','2026-12-18 00:17:51','2026-12-18 00:19:17',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:280960:26','Delays','[E][F] trains are running with delays in both directions while we perform track maintenance in Queens.','2026-12-18 00:19:09','2026-12-18 00:19:09','2026-12-18 00:19:17',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
