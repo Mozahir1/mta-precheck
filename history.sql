@@ -5106,7 +5106,7 @@ INSERT INTO "alerts" VALUES('lmm:alert:281101:26','Delays','Downtown [4][6] trai
 INSERT INTO "alerts" VALUES('lmm:alert:281102:26','Delays','Uptown [2] trains are running with delays while we address a signal problem at Church Av.','2026-12-19 04:53:24','2026-12-19 04:53:24','2026-12-19 04:54:05',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:281103:26','Delays','[1][2][3] trains are running with delays in both directions after we restored third-rail power between Christopher St-Stonewall and Times Sq-42 St.','2026-12-19 04:54:59','2026-12-19 04:56:33','2026-12-19 04:56:06','2026-12-19 05:18:20');
 INSERT INTO "alerts" VALUES('lmm:alert:281105:26','Delays','Downtown [1] trains are running with delays after we moved a train that had its brakes activated at 103 St.','2026-12-19 05:13:21','2026-12-19 05:17:54','2026-12-19 05:14:18','2026-12-19 05:54:39');
-INSERT INTO "alerts" VALUES('lmm:alert:281107:26','Delays','Church Av-bound [G] trains are running with delays after we moved a train that had its breaks activated near Flushing Av.','2026-12-19 05:53:06','2026-12-19 05:58:39','2026-12-19 05:54:39',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:281107:26','Delays','Church Av-bound [G] trains are running with delays after we moved a train that had its breaks activated near Flushing Av.','2026-12-19 05:53:06','2026-12-19 06:15:58','2026-12-19 05:54:39',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
