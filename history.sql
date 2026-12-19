@@ -3054,6 +3054,8 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:281090:32','2',32);
 INSERT INTO "alert_lines" VALUES('lmm:alert:281090:34','3',34);
 INSERT INTO "alert_lines" VALUES('lmm:alert:281090:35','3',35);
 INSERT INTO "alert_lines" VALUES('lmm:alert:281092:26','1',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:281093:26','1',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:281092:34','1',34);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -5059,7 +5061,7 @@ INSERT INTO "alerts" VALUES('lmm:alert:281076:26','Delays','Uptown [B][C] trains
 INSERT INTO "alerts" VALUES('lmm:alert:281077:26','Delays','Downtown [N][W] trains are running with delays after we removed a train with a door problem from service at Astoria-Ditmars Blvd.','2026-12-18 21:34:49','2026-12-18 21:48:23','2026-12-18 21:34:54','2026-12-18 22:27:35');
 INSERT INTO "alerts" VALUES('lmm:alert:281078:26','Delays','Downtown [B][C] trains are running with delays after we requested EMS assistance for someone in need on a train at 81 St-Museum of Natural History.','2026-12-18 21:41:23','2026-12-18 21:42:51','2026-12-18 21:43:01','2026-12-18 22:27:35');
 INSERT INTO "alerts" VALUES('lmm:alert:281080:26','Delays','Uptown [D] trains are running with delays after we safely moved crews into place to conduct maintenance near DeKalb Av.','2026-12-18 22:25:38','2026-12-18 22:30:47','2026-12-18 22:27:35','2026-12-18 22:47:51');
-INSERT INTO "alerts" VALUES('lmm:alert:281082:26','Delays','Uptown [F] and Court Sq-bound [G] trains are running with delays while we address a signal problem at Carroll St.','2026-12-18 22:35:00','2026-12-18 22:35:00','2026-12-18 22:35:41',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:281082:26','Delays','Uptown [F] and Court Sq-bound [G] trains are running with delays while we address a signal problem at Carroll St.','2026-12-18 22:35:00','2026-12-18 22:35:00','2026-12-18 22:35:41','2026-12-19 02:16:30');
 INSERT INTO "alerts" VALUES('lmm:alert:281081:26','Delays','Jamaica-bound [E][F] trains are running with delays after we moved a train that had its brakes activated near 21 St-Queensbridge.','2026-12-18 22:34:09','2026-12-18 22:51:03','2026-12-18 22:35:41','2026-12-18 23:00:00');
 INSERT INTO "alerts" VALUES('lmm:alert:281083:26','Delays','[A] and [H] trains are running with delays in both directions after the South Channel Bridge opened for marine traffic to pass.','2026-12-18 22:46:35','2026-12-18 22:59:07','2026-12-18 22:47:51','2026-12-18 23:48:37');
 INSERT INTO "alerts" VALUES('lmm:alert:281084:26','Delays','Downtown [A][E] trains are running with delays after we requested EMS for a person in need of assistance at 34 St-Penn Station.','2026-12-18 23:07:10','2026-12-18 23:07:10','2026-12-18 23:08:06','2026-12-18 23:48:37');
@@ -5068,10 +5070,12 @@ INSERT INTO "alerts" VALUES('lmm:alert:281088:10','Boarding Change','Broad St-bo
 INSERT INTO "alerts" VALUES('lmm:alert:281088:26','Delays','Broad St-bound [J] trains are running with delays after NYPD responded to people being disruptive on a train at Essex St.','2026-12-19 00:17:07','2026-12-19 00:21:58','2026-12-19 00:23:02','2026-12-19 00:55:28');
 INSERT INTO "alerts" VALUES('lmm:alert:281089:26','Delays','[1][2][3] trains are running with delays in both directions after we investigated a loss of third-rail power between Times Sq-42 St and Chambers St.','2026-12-19 00:54:05','2026-12-19 00:58:18','2026-12-19 00:55:28','2026-12-19 01:09:53');
 INSERT INTO "alerts" VALUES('lmm:alert:281090:26','Delays','Downtown [2] trains are running via the [5] line from 149 St-Hostos to Nevins St. Downtown [3] trains are delayed.','2026-12-19 00:57:12','2026-12-19 00:57:12','2026-12-19 00:57:29','2026-12-19 01:09:53');
-INSERT INTO "alerts" VALUES('lmm:alert:281090:32','Reroute','[2] trains are disrupted in Manhattan. [3] train service is suspended. There is no downtown [3] trains from Harlem-148 St to 96 St.','2026-12-19 00:57:12','2026-12-19 01:56:39','2026-12-19 00:57:29',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:281090:32','Reroute','[2] train service is disrupted in Manhattan. [3] train service is suspended.','2026-12-19 00:57:12','2026-12-19 02:54:40','2026-12-19 00:57:29',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:281090:34','Part Suspended','[2] trains are disrupted in Manhattan. [3] trains are delayed in both directions. There is no downtown [3] trains from Harlem-148 St to 96 St.','2026-12-19 00:57:12','2026-12-19 01:43:48','2026-12-19 01:09:53','2026-12-19 01:58:19');
-INSERT INTO "alerts" VALUES('lmm:alert:281090:35','Suspended','[2] trains are disrupted in Manhattan. [3] train service is suspended. There is no downtown [3] trains from Harlem-148 St to 96 St.','2026-12-19 00:57:12','2026-12-19 01:56:39','2026-12-19 01:58:19',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:281092:26','Delays','Downtown [1] trains are delayed while we address a switch problem at 103 St.','2026-12-19 02:03:35','2026-12-19 02:03:35','2026-12-19 02:04:22',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:281090:35','Suspended','[2] train service is disrupted in Manhattan. [3] train service is suspended.','2026-12-19 00:57:12','2026-12-19 02:54:40','2026-12-19 01:58:19',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:281092:26','Delays','Downtown [1] trains are delayed while we address a switch problem at 103 St.','2026-12-19 02:03:35','2026-12-19 02:03:35','2026-12-19 02:04:22','2026-12-19 02:50:52');
+INSERT INTO "alerts" VALUES('lmm:alert:281093:26','Delays','Van Cortlandt Park-242 St-bound [1] trains are running with delays after we moved a train that had its brakes activated at 145 St.','2026-12-19 02:06:51','2026-12-19 02:35:35','2026-12-19 02:08:26','2026-12-19 02:50:52');
+INSERT INTO "alerts" VALUES('lmm:alert:281092:34','Part Suspended','There is no downtown [1] train service between 137 St-City College and 96 St.','2026-12-19 02:03:35','2026-12-19 03:03:14','2026-12-19 02:50:52',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
