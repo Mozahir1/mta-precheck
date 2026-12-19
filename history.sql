@@ -3043,6 +3043,9 @@ INSERT INTO "alert_lines" VALUES('lmm:alert:281083:26','A',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:281083:26','H',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:281084:26','A',26);
 INSERT INTO "alert_lines" VALUES('lmm:alert:281084:26','E',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:281086:26','3',26);
+INSERT INTO "alert_lines" VALUES('lmm:alert:281088:10','J',10);
+INSERT INTO "alert_lines" VALUES('lmm:alert:281088:26','J',26);
 CREATE TABLE alerts (
     alert_id   TEXT PRIMARY KEY,             -- the MTA's id, e.g. 'lmm:alert:123456:4' or 'lmm:planned_work:31498'
     kind       TEXT NOT NULL,                -- 'Delays', 'Planned - Stops Skipped', 'Reroute', ...
@@ -5050,8 +5053,11 @@ INSERT INTO "alerts" VALUES('lmm:alert:281078:26','Delays','Downtown [B][C] trai
 INSERT INTO "alerts" VALUES('lmm:alert:281080:26','Delays','Uptown [D] trains are running with delays after we safely moved crews into place to conduct maintenance near DeKalb Av.','2026-12-18 22:25:38','2026-12-18 22:30:47','2026-12-18 22:27:35','2026-12-18 22:47:51');
 INSERT INTO "alerts" VALUES('lmm:alert:281082:26','Delays','Uptown [F] and Court Sq-bound [G] trains are running with delays while we address a signal problem at Carroll St.','2026-12-18 22:35:00','2026-12-18 22:35:00','2026-12-18 22:35:41',NULL);
 INSERT INTO "alerts" VALUES('lmm:alert:281081:26','Delays','Jamaica-bound [E][F] trains are running with delays after we moved a train that had its brakes activated near 21 St-Queensbridge.','2026-12-18 22:34:09','2026-12-18 22:51:03','2026-12-18 22:35:41','2026-12-18 23:00:00');
-INSERT INTO "alerts" VALUES('lmm:alert:281083:26','Delays','[A] and [H] trains are running with delays in both directions after the South Channel Bridge opened for marine traffic to pass.','2026-12-18 22:46:35','2026-12-18 22:59:07','2026-12-18 22:47:51',NULL);
-INSERT INTO "alerts" VALUES('lmm:alert:281084:26','Delays','Downtown [A][E] trains are running with delays after we requested EMS for a person in need of assistance at 34 St-Penn Station.','2026-12-18 23:07:10','2026-12-18 23:07:10','2026-12-18 23:08:06',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:281083:26','Delays','[A] and [H] trains are running with delays in both directions after the South Channel Bridge opened for marine traffic to pass.','2026-12-18 22:46:35','2026-12-18 22:59:07','2026-12-18 22:47:51','2026-12-18 23:48:37');
+INSERT INTO "alerts" VALUES('lmm:alert:281084:26','Delays','Downtown [A][E] trains are running with delays after we requested EMS for a person in need of assistance at 34 St-Penn Station.','2026-12-18 23:07:10','2026-12-18 23:07:10','2026-12-18 23:08:06','2026-12-18 23:48:37');
+INSERT INTO "alerts" VALUES('lmm:alert:281086:26','Delays','[3] trains are delayed entering and leaving Harlem-148 St while we get medical help for someone on a train at that station.','2026-12-18 23:48:16','2026-12-18 23:48:16','2026-12-18 23:48:37',NULL);
+INSERT INTO "alerts" VALUES('lmm:alert:281088:10','Boarding Change','Broad St-bound [J] trains are delayed while we request NYPD assistance for people being disruptive on a train at Essex St.','2026-12-19 00:17:07','2026-12-19 00:17:07','2026-12-19 00:18:59','2026-12-19 00:23:02');
+INSERT INTO "alerts" VALUES('lmm:alert:281088:26','Delays','Broad St-bound [J] trains are running with delays after NYPD responded to people being disruptive on a train at Essex St.','2026-12-19 00:17:07','2026-12-19 00:21:58','2026-12-19 00:23:02',NULL);
 CREATE TABLE check_alerts (
     check_id INTEGER NOT NULL REFERENCES checks (check_id),
     alert_id TEXT NOT NULL REFERENCES alerts (alert_id),
