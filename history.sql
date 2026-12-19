@@ -6340,6 +6340,31 @@ INSERT INTO "check_alerts" VALUES(578,'lmm:planned_work:36514');
 INSERT INTO "check_alerts" VALUES(578,'lmm:planned_work:36518');
 INSERT INTO "check_alerts" VALUES(578,'lmm:planned_work:36270');
 INSERT INTO "check_alerts" VALUES(580,'lmm:alert:281110:26');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36417');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36397');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36393');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36184');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36416');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36532');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36418');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:35772');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36538');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36537');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36394');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:37112');
+INSERT INTO "check_alerts" VALUES(584,'lmm:planned_work:36559');
+INSERT INTO "check_alerts" VALUES(585,'lmm:alert:281102:26');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:36520');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:36519');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:36401');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:35124');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:31498');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:29949');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:36515');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:36514');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:36518');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:36270');
+INSERT INTO "check_alerts" VALUES(585,'lmm:planned_work:36269');
 CREATE TABLE checks (
     check_id       INTEGER PRIMARY KEY,
     event          TEXT NOT NULL,
@@ -6932,6 +6957,9 @@ INSERT INTO "checks" VALUES(579,'testalpha','2026-12-19 08:00:00',30,'A B C D E 
 INSERT INTO "checks" VALUES(580,'testnum','2026-12-19 08:00:00',30,'1 2 3 4 5 6 7','2026-12-19 07:30:09',0);
 INSERT INTO "checks" VALUES(581,'testalpha','2026-12-19 08:00:00',10,'A B C D E F G J L M N Q R W Z','2026-12-19 07:50:19',0);
 INSERT INTO "checks" VALUES(582,'testnum','2026-12-19 08:00:00',10,'1 2 3 4 5 6 7','2026-12-19 07:50:19',0);
+INSERT INTO "checks" VALUES(583,'gym','2026-12-19 13:00:00',60,'R','2026-12-19 12:00:10',0);
+INSERT INTO "checks" VALUES(584,'testalpha','2026-12-19 13:00:00',60,'A B C D E F G J L M N Q R W Z','2026-12-19 12:00:10',0);
+INSERT INTO "checks" VALUES(585,'testnum','2026-12-19 13:00:00',60,'1 2 3 4 5 6 7','2026-12-19 12:00:10',0);
 CREATE INDEX alert_lines_by_line ON alert_lines (line);
 CREATE INDEX alerts_by_first_seen ON alerts (first_seen);
 CREATE VIEW alert_durations AS
